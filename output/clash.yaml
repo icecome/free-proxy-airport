@@ -7,47 +7,48 @@ unified-delay: true
 tcp-concurrent: true
 global-client-fingerprint: chrome
 generated-by: free-proxy-airport-v7.1
-generated-at: '2026-11-27T12:59:23.860270+00:00'
+generated-at: '2026-11-28T12:41:44.420414+00:00'
 proxies:
-- name: ⚠️ JP日本-147
+- name: ⚠️ JP日本-378
   type: ss
-  server: 8.209.198.176
+  server: 8.216.9.151
   port: 5555
   cipher: aes-256-gcm
   password: '123456'
   udp: true
-- name: ⚠️ 🇯🇵JP_3|142KB/s|M003-260806
+- name: ⚠️ 🇯🇵JP_56|583KB/s|F003-260618
+  type: ss
+  server: 8.216.8.0
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+- name: ⚠️ JP日本-418
+  type: ss
+  server: 8.211.154.126
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
+- name: ⚠️ 🇯🇵JP_5|396KB/s|M003-260806
   type: ss
   server: jpa.123069.xyz
   port: 53758
   cipher: aes-128-gcm
   password: Bwlqh7GcFB
-- name: ⚠️ 🇯🇵 日本 | JPN 2
-  server: 50.7.159.242
-  port: 443
-  type: vless
-  uuid: 8840fac2-5361-4cb6-b887-cd1b95092394
-  tls: true
-  servername: jp.reddotcorp.org
-  client-fingerprint: firefox
-  network: tcp
+- name: ⚠️ JP日本-452
+  type: ss
+  server: 8.216.17.189
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
   udp: true
-- type: vless
-  name: ⚠️ [free18#128] 🇯🇵_日本 (19)
-  server: jpg1radio.jumpernode.site
-  port: 443
-  uuid: f45ccbaa-521d-4d3a-a4e7-13a3094f2b90
-  flow: xtls-rprx-vision
-  udp: true
-  tls: true
-  servername: www.cdn.amazon.com
-  sni: www.cdn.amazon.com
-  skip-cert-verify: true
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: dtNeCNIcRgs8_EKIJg_oTJEsiA8KBU-QaE1yVpkoX0I
-    short-id: '949ddd6bacbc'
-- name: ⚠️ 🇸🇬 新加坡 (Singapore) 565 - xiaohe
+- name: ⚠️ [zhuhaiuk#025] JP - zhuhai.uk 02
+  type: socks5
+  server: 103.248.150.166
+  port: 42000
+  username: x0dM1dTw
+  password: ZWCdC3C1
+- name: ⚠️ 🇸🇬 新加坡 (Singapore) 549 - xiaohe
   server: 149.88.107.51
   port: 1270
   udp: true
@@ -58,48 +59,20 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: ⚠️ 🇸🇬 新加坡 (Singapore) 579 - xiaohe
-  server: 172.236.145.200
-  port: 119
-  udp: true
-  type: vless
-  uuid: e084837e-c738-4ce5-b691-cf4637356cd6
-  tls: true
-  servername: whatsapp.net
-  skip-cert-verify: true
-  client-fingerprint: chrome
-- name: ⚠️ 🇭🇰HK_94|670KB/s|C001-260618
+- name: ⚠️ [freeSub#055] D🔴🇸🇬hos_dokng.com_731ac5ff
+  password: '8888'
+  port: 1080
+  server: 47.236.168.243
+  type: socks5
+  username: '8888'
+- name: ⚠️ 🇺🇸US_514|1.3MB/s|M003-260806
   type: ss
-  server: waic.pro.main.sys-metric-report.com
-  port: 28014
-  cipher: chacha20-ietf-poly1305
-  password: abc62f00-95a8-4c2e-a85d-36a2cdc977da
-- name: ⚠️ 🇺🇸US_752|1.1MB/s|S004-260618
-  type: ss
-  server: 108.181.9.202
-  port: 8388
-  cipher: chacha20-ietf-poly1305
-  password: G5p6ww4o67HB
-- name: ⚠️ 🇺🇸US_761|1.4MB/s|M003-260806
-  type: ss
-  server: 64.42.181.98
-  port: 12992
-  cipher: aes-128-gcm
-  password: dbf6a2305d0c50e7217ff13513c20a4b
-- name: ⚠️ 🇺🇸US_738|1.6MB/s|M003-260806
-  type: ss
-  server: 108.181.133.138
+  server: 108.181.88.2
   port: 443
   cipher: chacha20-ietf-poly1305
-  password: H12pAAJYL
-- name: ⚠️ 🇺🇸US_735|1.9MB/s|S004-260618
-  type: ss
-  server: 38.99.82.34
-  port: 443
-  cipher: chacha20-ietf-poly1305
-  password: TyWIy6paiFUX
-- name: ⚠️ 🇺🇸 美国 (United States) 174 - xiaohe
-  server: 172.111.36.244
+  password: 6yzcGxLalx0T
+- name: ⚠️ 🇺🇸 美国 (United States) 139 - xiaohe
+  server: 167.88.63.37
   port: 1270
   udp: true
   type: vmess
@@ -109,39 +82,7 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: ⚠️ 🇺🇸US_745|728KB/s|M003-260806
-  type: vless
-  server: x.m-90.xyz
-  port: 443
-  uuid: eee8ae65-bc48-438f-a606-a96f10bfb3b8
-  tls: true
-  sni: x.m-90.xyz
-  network: ws
-  ws-opts:
-    path: /t.me/TEAMNETGRATISCOL
-    headers:
-      Host: x.m-90.xyz
-  client-fingerprint: chrome
-- name: ⚠️ 🇺🇸US_605|566KB/s|M003-260806
-  type: vless
-  server: kuruish.org
-  port: 443
-  uuid: 03fcc618-b93d-6796-6aed-8a38c975d581
-  tls: true
-  sni: kuruish.org
-  client-fingerprint: chrome
-- name: ⚠️ 🇺🇸 美国 (United States) 525 - xiaohe
-  server: 196.198.111.138
-  port: 8443
-  udp: true
-  type: vless
-  uuid: 0173d52e-8e1b-4681-831e-11529677b72f
-  flow: xtls-rprx-vision
-  tls: true
-  servername: api-6b04608f.adhil.uk
-  skip-cert-verify: false
-  client-fingerprint: safari
-- name: ⚠️ 🇺🇸 美国 (United States) 441 - xiaohe
+- name: ⚠️ 🇺🇸 美国 (United States) 350 - xiaohe
   server: edge.bookmai.com
   port: 443
   udp: true
@@ -153,23 +94,22 @@ proxies:
     public-key: SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc
   servername: mother-earth.fyi
   client-fingerprint: chrome
-- name: ⚠️ 🇺🇸 美国 (United States) 78
+- type: vmess
+  name: ⚠️ [ermaozi#009] 🇺🇸 机场推荐:dafei.de 美国 26_IPV4
   server: www.shopify.com
   port: 443
-  udp: true
-  type: vmess
   uuid: 6a89a215-22bf-4bd7-9642-b95b2e09583a
-  alterId: 0
   cipher: auto
+  alterId: 0
   tls: true
   servername: guanwang.awsno.com
-  skip-cert-verify: false
+  sni: guanwang.awsno.com
   network: ws
   ws-opts:
     path: /hls/cctv5phd.m3u8
     headers:
       Host: guanwang.awsno.com
-- name: ⚠️ 🇺🇸 美国 (United States) 47
+- name: ⚠️ 🇺🇸 美国 (United States) 337 - xiaohe
   server: guanwang.awsno.com
   port: 443
   udp: true
@@ -185,7 +125,7 @@ proxies:
     path: /hls/cctv5phd.m3u8
     headers:
       Host: guanwang.awsno.com
-- name: ⚠️ 🇺🇸 美国 (United States) 342 - aceo
+- name: ⚠️ 🇺🇸 美国 (United States) 145
   server: 172.64.145.93
   port: 443
   udp: true
@@ -201,342 +141,80 @@ proxies:
     path: /hls/cctv5phd.m3u8
     headers:
       Host: guanwang.awsno.com
-- name: ⚠️ JP日本-454
+- name: ⚠️ us|2abc|puddincat07@Telegram
+  password: test123
+  port: 1080
+  server: 104.168.249.36
+  type: socks5
+  username: test123
+- name: ⚠️ 🇳🇱NL_251|2.8MB/s|M003-260806
   type: ss
-  server: 8.216.8.185
-  port: 5555
-  cipher: aes-256-gcm
-  password: '123456'
-  udp: true
-- alpn:
-  - ''
-  alterId: 0
-  cipher: auto
-  name: '⚠️ [ermaozi#060] 🇸🇬 新加坡 | SGP #1'
-  network: ws
-  port: 54327
-  server: 8.222.172.146
-  skip-cert-verify: true
-  tls: false
-  type: vmess
-  udp: true
-  uuid: 8a3d03bc-9b35-43b4-d901-c8531f2bbc6d
-  ws-opts:
-    path: /pages
-- client-fingerprint: firefox
-  name: '⚠️ [NoMoreWalls#088] 🇯🇵 日本 | JPN #1'
-  network: ws
-  port: 8463
-  server: 213.183.41.31
-  servername: share.plumstatic.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: eb62cabf-5901-403a-aa0c-b1d9ed1b346d
-  ws-opts:
-    path: /ws
-- name: ⚠️ 🇬🇧GB_45|4.7MB/s|M003-260806
-  type: ss
-  server: 51.195.248.85
-  port: 14114
+  server: 51.158.26.27
+  port: 15104
   cipher: aes-128-gcm
-  password: 8bc8CZHJUuNcD6pI66wcSxXhYWB4iORQ
-- name: ⚠️ 🇫🇷FR_153|4.4MB/s|S004-260618
+  password: vldolmlmzmypc36okhum
+- name: ⚠️ 🇫🇷FR_171|5.0MB/s|S004-260618
   type: ss
   server: 23.162.152.245
   port: 443
   cipher: chacha20-ietf-poly1305
   password: ySGkGhr2sKHV
-- name: ⚠️ 🇬🇧GB_46|526KB/s|M003-260806
+- name: ⚠️ 🇳🇱NL_249|3.1MB/s|M003-260806
   type: ss
-  server: 82.145.63.22
-  port: 18667
-  cipher: aes-128-gcm
-  password: bZndo716esIr4jQ1QvBPjFSPJhSmjZ/v
-- name: ⚠️ 🇳🇱 荷兰 | NLD
-  server: 185.16.110.62
-  port: 2052
-  type: vless
-  uuid: 85432578-96fd-4613-a255-e235a81cc94b
-  tls: false
-  network: ws
-  ws-opts:
-    path: /?ed=2052
-    headers:
-      Host: cd90.u8o.lol
-  udp: true
-- name: ⚠️ 🇩🇪DE_122|397KB/s|M003-260806
-  type: ss
-  server: 8.220.83.202
-  port: 443
-  cipher: 2022-blake3-chacha20-poly1305
-  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
-- name: ⚠️ 🇪🇸ES_46|2.8MB/s|M003-260806
-  type: ss
-  server: 108.181.121.170
+  server: 108.181.124.226
   port: 443
   cipher: chacha20-ietf-poly1305
-  password: qItG8SueYQcP
-- name: ⚠️ UN-VLESS-04
-  type: vless
-  server: 204.138.145.163
-  port: 443
-  udp: true
-  uuid: 9e92bb57-2332-4c30-bb97-f269a94e53a3
-  network: tcp
-  tls: true
-  servername: www.microsoft.com
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: SkR5Vn9gdkPsr7MInaC9rkAaJz57VeGN4U2AgXaol0s
-    short-id: '296654cee8d6832e'
-- name: ⚠️ 🇪🇸ES_49|3.7MB/s|M003-260806
+  password: 6daLqV3AjUb3
+- name: ⚠️ 🇪🇸ES_25|4.1MB/s|M003-260806
   type: ss
   server: 108.181.121.178
   port: 443
   cipher: chacha20-ietf-poly1305
   password: WSyL4XTwNsdv
-- cipher: aes-256-gcm
-  name: ⚠️ [NoMoreWalls#167] 🇷🇺[www.v2nodes.com] ss-RU-1624...
-  password: 5mKjXAGrliIAlYwWDeFzkCEMIgQdFQLe
-  port: 18443
-  server: 194.87.69.12
+- name: ⚠️ 🇪🇸ES_21|3.8MB/s|M003-260806
   type: ss
-- name: ⚠️ 🇳🇱NL_254|8.4MB/s|M003-260806
-  type: hysteria2
-  server: 171.22.183.158
-  port: 42848
-  password: 04920673-035c-410d-94e4-5b1469d3fb6f
-  tls: true
-  sni: 171.22.183.158
-  up: 100 Mbps
-  down: 200 Mbps
-- name: ⚠️ 🇳🇱 荷兰 | NLD 3
-  server: 98.98.132.110
+  server: 108.181.121.170
   port: 443
-  type: vless
-  uuid: e2f43a75-e683-4d09-96e8-3ad1f2e57100
-  tls: true
-  alpn:
-  - h2
-  servername: a1116.afl7t8f.com
-  client-fingerprint: chrome
-  network: grpc
-  grpc-opts:
-    grpc-mode: gun
-    grpc-service-name: 2e7d5cf6a7e50c564bfddf62c87e02e1
-  udp: true
-- name: ⚠️ 🇳🇱NL_269|5.6MB/s|M003-260806
-  type: hysteria2
-  server: 185.200.199.179
-  port: 54706
-  password: Cqx5aT9Zux
-  tls: true
-  sni: 185.200.199.179
-  up: 100 Mbps
-  down: 200 Mbps
-- name: ⚠️ 🇫🇷FR_154|3.6MB/s|M003-260806
+  cipher: chacha20-ietf-poly1305
+  password: qItG8SueYQcP
+- name: ⚠️ 🇷🇺RU_5|130KB/s|K001-260618
+  type: ss
+  server: 194.87.69.12
+  port: 18443
+  cipher: aes-256-gcm
+  password: 5mKjXAGrliIAlYwWDeFzkCEMIgQdFQLe
+- name: ⚠️ 🇫🇷FR_172|2.0MB/s|M003-260806
   type: ss
   server: leviko-fr1459.shopingggg.ir
   port: 443
   cipher: chacha20-ietf-poly1305
   password: ySGkGhr2sKHV
-- name: ⚠️ 🇩🇪DE_120|3.8MB/s|P002-260618
-  type: hysteria2
-  server: 128.254.186.57
-  port: 13337
-  password: 900c8c92-1979-4c7c-8f2f-63e87d53d8fe
-  tls: true
-  sni: mother-earth.fyi
-  up: 100 Mbps
-  down: 200 Mbps
-- name: ⚠️ 🇫🇷FR_155|3.7MB/s|M003-260806
+- name: ⚠️ 🇫🇷FR_173|3.7MB/s|M003-260806
   type: ss
   server: leviko-fr5418.shopingggg.ir
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: ⚠️ 🇵🇱PL_16|2.2MB/s|M003-260806
-  type: hysteria2
-  server: 194.87.224.137
-  port: 9443
-  password: lvu_3390f238bef4e3058ac47c87473755cf_07cd5acf7265adf5c1210040ca46facf:np2.1.HJjJucZ0-OZZUq5Njkl48v1gYx7ol9rXjxYXZUxrQdM
-  tls: true
-  sni: n34.neproxy.net
-  up: 100 Mbps
-  down: 200 Mbps
-- name: ⚠️ 🇳🇱NL_255|2.8MB/s|M003-260806
-  type: hysteria2
-  server: 91.211.27.231
-  port: 42848
-  password: 04920673-035c-410d-94e4-5b1469d3fb6f
-  tls: true
-  sni: 171.22.183.158
-  up: 100 Mbps
-  down: 200 Mbps
-- name: ⚠️ 🇩🇪DE_116|4.0MB/s|A003-260618
-  type: hysteria2
-  server: 128.254.186.190
-  port: 13337
-  password: 900c8c92-1979-4c7c-8f2f-63e87d53d8fe
-  tls: true
-  sni: mother-earth.fyi
-  up: 100 Mbps
-  down: 200 Mbps
-- name: '⚠️ [NoMoreWalls#032] @OutlineReleasedKey #2'
-  password: 87bb2ac4-b7a1-0001-b11d-2107709ea6cb
-  port: 443
-  server: 136.148.83.69
-  sni: szqbx-ru-77dc.my-fade.cloud
+- name: ⚠️ 🇩🇪DE_133|3.4MB/s|M001-260618
+  type: vmess
+  server: 94.130.237.57
+  port: 27154
+  uuid: d9d02f3e-c877-4a1f-990e-f2418777f745
+  alterId: 0
+  cipher: auto
   tls: false
+  network: ws
+  ws-opts:
+    path: /Telegram=@AmyraxVPN
+- name: ⚠️ 🇩🇪DE_112|2.5MB/s|M003-260806
   type: hysteria2
-  up: 100 Mbps
-  down: 200 Mbps
-- name: ⚠️ 🇩🇪DE_113|1.2MB/s|M003-260806
-  type: hysteria2
-  server: der.substituteme.space
+  server: 48.102.229.114
   port: 443
   password: 7ltdv0p-ThUzWHLNKwejOnmWRVfgq7gswzL34GP_7n8
   tls: true
   sni: der.substituteme.space
   up: 100 Mbps
   down: 200 Mbps
-- name: ⚠️ 🇩🇪DE_143|1.4MB/s|M003-260806
-  type: vless
-  server: api.setevoypriliv.cc
-  port: 443
-  uuid: 9a0b863b-d0aa-42ab-b51a-ecbdc582ba19
-  tls: true
-  sni: api.setevoypriliv.cc
-  flow: xtls-rprx-vision
-  client-fingerprint: safari
-  reality-opts:
-    public-key: r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs
-    short-id: 'a8'
-- name: ⚠️ 🇩🇪DE_139|927KB/s|M003-260806
-  type: hysteria2
-  server: 128.254.186.213
-  port: 13337
-  password: 900c8c92-1979-4c7c-8f2f-63e87d53d8fe
-  tls: true
-  sni: mother-earth.fyi
-  up: 100 Mbps
-  down: 200 Mbps
-- name: ⚠️ 🇩🇪DE_111|2.9MB/s|M003-260806
-  type: hysteria2
-  server: 48.102.130.17
-  port: 443
-  password: PEisy6m-98HcX1TWZt0yXiCS7jRZG4IzKQTXo6k1qb4
-  tls: true
-  sni: de2.substituteme.space
-  up: 100 Mbps
-  down: 200 Mbps
-- name: ⚠️ 🇳🇱NL_135|3.4MB/s|A004-260618
-  type: hysteria2
-  server: promo.betust.net
-  port: 443
-  password: d4ca9415f0eac7897472e1e5b86d2e96
-  tls: true
-  sni: promo.betust.net
-  up: 100 Mbps
-  down: 200 Mbps
-- name: ⚠️ 🇷🇺 俄罗斯 | RUS
-  server: vps3.nemnogogo.com
-  port: 443
-  type: vless
-  uuid: 38308ff1-5aa9-494f-a25a-0f2870d56b3e
-  tls: true
-  alpn:
-  - h2
-  servername: vps3.nemnogogo.com
-  client-fingerprint: firefox
-  network: grpc
-  grpc-opts:
-    grpc-mode: gun
-    grpc-service-name: mobile.api.Event
-  udp: true
-- name: ⚠️ [NoMoreWalls#217] 🇰🇷KR_1|4.7MB/s
-  port: 1080
-  server: 59.11.209.162
-  skip-cert-verify: true
-  type: socks5
-- name: ⚠️ UN-VLESS-01
-  type: vless
-  server: 202.144.192.76
-  port: 13779
-  udp: true
-  uuid: 928e6cce-8ced-4243-9a48-a6642edd09b0
-  network: raw
-  tls: true
-  servername: tesla.com
-  client-fingerprint: random
-  host: tesla.com
-  reality-opts:
-    public-key: llTyp52oRXnJmQ3I9UUrmlwbMA79B-wLCRHCu-8dLGg
-    short-id: 'af1bdd293097b664'
-- name: ⚠️ 🇸🇪 瑞典 (Sweden) 436 - xiaohe
-  server: leviko-se3307.shopingggg.ir
-  port: 1270
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- alpn:
-  - h2
-  client-fingerprint: firefox
-  grpc-opts:
-    grpc-mode: gun
-    grpc-service-name: mobile.api.Event
-  name: ⚠️ [NoMoreWalls#273] 🇷🇺 俄罗斯 | RUS
-  network: grpc
-  port: 443
-  server: leviko-ru0640.shopingggg.ir
-  servername: vps3.nemnogogo.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 38308ff1-5aa9-494f-a25a-0f2870d56b3e
-- name: ⚠️ 🇺🇦 乌克兰 (Ukraine) 416
-  server: 104.21.44.113
-  port: 443
-  udp: true
-  type: trojan
-  password: 963A4918-A630-29DA-A873-093CDF8AD784
-  sni: bitter-math-4364.vpnetwork3567.workers.dev
-  skip-cert-verify: false
-  network: ws
-  ws-opts:
-    path: /
-- name: ⚠️ 🇳🇱 荷兰 (Netherlands) 403
-  server: 201.51.11.65
-  port: 443
-  udp: true
-  type: vless
-  uuid: 1e2b9c0c-4f9b-56f5-a062-1c4f2d2aa200
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: GiDgVRVYrTkv1mZJeFVWkr736Iey2kqLM6L0eUbffV8
-  servername: absolute-disaster.org
-  client-fingerprint: chrome
-- name: ⚠️ [zhuhaiuk#023] DE - zhuhai.uk 02
-  type: vless
-  server: bookend.filnex.baby
-  port: 443
-  uuid: 749b1c56-e658-4bf5-94bd-5c3286a4aed1
-  udp: true
-  network: ws
-  tls: true
-  servername: ferncrest.gerqix.online
-  client-fingerprint: firefox
-  ws-opts:
-    path: /api/de1/stream
-    headers:
-      Host: bookend.filnex.baby
 - name: ⚠️ 🇬🇧 英国 | GBR
   server: uk-tube-01.stre4m.net
   port: 13337
@@ -549,104 +227,34 @@ proxies:
   - h3
   up: 100 Mbps
   down: 200 Mbps
-- name: ⚠️ 🇫🇮FI_20|1.9MB/s|M003-260806
-  type: vless
-  server: a80b5386.fi16.h1clayd.click
+- name: ⚠️ 🇩🇪DE_125|3.0MB/s|P002-260618
+  type: hysteria2
+  server: 128.254.186.57
+  port: 13337
+  password: 900c8c92-1979-4c7c-8f2f-63e87d53d8fe
+  tls: true
+  sni: mother-earth.fyi
+  up: 100 Mbps
+  down: 200 Mbps
+- name: ⚠️ 🇩🇪DE_118|3.5MB/s|M003-260806
+  type: hysteria2
+  server: de2.substituteme.space
   port: 443
-  uuid: 2ccb06b6-9eac-44eb-ade7-c1e5afb8e7df
+  password: PEisy6m-98HcX1TWZt0yXiCS7jRZG4IzKQTXo6k1qb4
   tls: true
-  sni: a80b5386.fi16.h1clayd.click
-  client-fingerprint: firefox
-  reality-opts:
-    public-key: PslSaSQWP4BZZmkL7irab4FMti8sW6BvoC7ytFjJFyc
-    short-id: 'cc678f10161992a9'
-- client-fingerprint: firefox
-  name: '⚠️ [NoMoreWalls#092] 🇱🇻 拉脱维亚 | LVA #1'
-  network: ws
-  port: 8450
-  server: 213.183.45.23
-  servername: fonts.plumstatic.com
+  sni: de2.substituteme.space
+  up: 100 Mbps
+  down: 200 Mbps
+- name: ⚠️ 🇩🇪DE_123|2.6MB/s|A003-260618
+  type: hysteria2
+  server: 128.254.186.190
+  port: 13337
+  password: 900c8c92-1979-4c7c-8f2f-63e87d53d8fe
   tls: true
-  type: vless
-  udp: true
-  uuid: eb62cabf-5901-403a-aa0c-b1d9ed1b346d
-  ws-opts:
-    path: /ws
-- name: ⚠️ 🇨🇦 加拿大 (Canada) 440 - aceo
-  server: 510.150333.xyz
-  port: 21003
-  udp: true
-  type: vless
-  uuid: 67952583-8572-42e1-943d-0602794f885b
-  tls: true
-  reality-opts:
-    public-key: IRaSB0ImgMO7fsrIbh9i3Pz-bgo5F1jKeC51Fpfs9AA
-    short-id: 'f3602a3a1cf928b7'
-  servername: www.cloudflare.com
-  client-fingerprint: random
-- name: ⚠️ 🇨🇦 加拿大 (Canada) 105
-  server: 103.106.229.177
-  port: 21004
-  udp: true
-  type: vless
-  uuid: 67952583-8572-42e1-943d-0602794f885b
-  tls: true
-  reality-opts:
-    public-key: IRaSB0ImgMO7fsrIbh9i3Pz-bgo5F1jKeC51Fpfs9AA
-    short-id: '4e0418d648f86141'
-  servername: www.cloudflare.com
-  client-fingerprint: chrome
-- name: ⚠️ 🇨🇦 加拿大 (Canada) 632 - xiaohe
-  server: 510.150333.xyz
-  port: 21001
-  udp: true
-  type: vless
-  uuid: 67952583-8572-42e1-943d-0602794f885b
-  tls: true
-  reality-opts:
-    public-key: IRaSB0ImgMO7fsrIbh9i3Pz-bgo5F1jKeC51Fpfs9AA
-    short-id: 'a51c3ccb2320024a'
-  servername: www.cloudflare.com
-  client-fingerprint: chrome
-- type: vless
-  name: ⚠️ [free18#016] 🇷🇺_俄罗斯 (4)
-  server: 213.183.45.23
-  port: 8454
-  uuid: eb62cabf-5901-403a-aa0c-b1d9ed1b346d
-  udp: true
-  tls: true
-  servername: store.plumstatic.com
-  sni: store.plumstatic.com
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /ws
-- client-fingerprint: firefox
-  name: '⚠️ [NoMoreWalls#104] 🏳[www.v2nodes.com] vless- #7'
-  network: ws
-  port: 8444
-  server: 213.183.45.23
-  servername: media.plumstatic.com
-  tls: true
-  type: vless
-  uuid: eb62cabf-5901-403a-aa0c-b1d9ed1b346d
-  ws-opts:
-    path: /ws
-- type: vless
-  name: ⚠️ [free18#015] 🇷🇺_俄罗斯 (2)
-  server: 213.183.41.31
-  port: 8459
-  uuid: eb62cabf-5901-403a-aa0c-b1d9ed1b346d
-  udp: true
-  tls: true
-  servername: photos.plumstatic.com
-  sni: photos.plumstatic.com
-  skip-cert-verify: true
-  client-fingerprint: firefox
-  network: ws
-  ws-opts:
-    path: /ws
-- name: ⚠️ 🇩🇪 德国 | DEU 2
+  sni: mother-earth.fyi
+  up: 100 Mbps
+  down: 200 Mbps
+- name: ⚠️ 🇩🇪 德国 | DEU 4
   server: 91.107.185.86
   port: 16893
   type: vless
@@ -659,87 +267,183 @@ proxies:
   client-fingerprint: chrome
   network: tcp
   udp: true
-- name: ⚠️ 🇳🇱 荷兰 (Netherlands) 475
-  server: 153.52.85.149
-  port: 443
-  udp: true
+- name: ⚠️ 🇩🇪 德国 | DEU
+  server: 196.198.111.166
+  port: 8443
   type: vless
-  uuid: 4201786b-d99b-4147-a5f0-20d47acddb81
+  uuid: f121ffc8-f6dc-4728-a871-a05e3f9cf8c5
+  tls: true
   flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: VZS639V1i-35g7VXb9EoTYL-Srm7858sxcvFAunncmA
-    short-id: '8d0d0679f42ffd98'
-  servername: 8a2e72t.nl20.h1clayd.shop
-  client-fingerprint: chrome
-- name: ⚠️ 🇬🇧 英国 | GBR 3
-  server: 136.148.83.70
-  port: 443
-  type: vless
-  uuid: 00000000-0000-0001-0000-000000000000
-  tls: true
-  servername: aszbk-ru-78dc.my-fade.cloud
-  client-fingerprint: chrome
+  servername: usr-6b09ce88-api-v3.alcors.net
+  client-fingerprint: firefox
   network: tcp
   udp: true
-- name: ⚠️ 🇵🇱PL_18|460KB/s|M003-260806
+- name: ⚠️ 🇩🇪DE_97|1.2MB/s|M003-260806
   type: vless
-  server: 188.225.33.67
-  port: 443
-  uuid: b432a23a-acff-425c-bf69-70480cd6ed09
-  tls: true
-  sni: x55cf8ug.devcdn.icu
+  server: 104.16.0.1
+  port: 2052
+  uuid: 5744e593-1cc8-48fa-b8ca-57cd494fe35b
+  sni: eu02.123450908.xyz
   network: ws
   ws-opts:
-    path: /edge/chunk/b2265efffa29/
+    path: /rain1226
     headers:
-      Host: x55cf8ug.devcdn.icu
-  client-fingerprint: edge
-- cipher: 2022-blake3-chacha20-poly1305
-  name: '⚠️ [NoMoreWalls#202] 🇩🇪 德国 | DEU #4'
-  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
-  port: 443
-  server: 8.211.56.98
+      Host: eu02.123450908.xyz
+- name: ⚠️ 🇩🇪DE_139|3.0MB/s|M003-260806
+  type: hysteria2
+  server: 128.254.186.163
+  port: 13337
+  password: 900c8c92-1979-4c7c-8f2f-63e87d53d8fe
+  tls: true
+  sni: mother-earth.fyi
+  up: 100 Mbps
+  down: 200 Mbps
+- name: ⚠️ 🇩🇪DE_135|3.2MB/s|M003-260806
+  type: hysteria2
+  server: 128.254.186.213
+  port: 13337
+  password: 900c8c92-1979-4c7c-8f2f-63e87d53d8fe
+  tls: true
+  sni: mother-earth.fyi
+  up: 100 Mbps
+  down: 200 Mbps
+- name: ⚠️ 🇩🇪DE_49|801KB/s|M003-260806
+  type: vless
+  server: eu02.123450908.xyz
+  port: 2052
+  uuid: 5744e593-1cc8-48fa-b8ca-57cd494fe35b
+  network: ws
+  ws-opts:
+    path: /rain1226
+    headers:
+      Host: eu02.123450908.xyz
+- name: ⚠️ 🇩🇪DE_100|1.2MB/s|A001-260618
+  type: vless
+  server: 172.64.229.129
+  port: 2052
+  uuid: 5744e593-1cc8-48fa-b8ca-57cd494fe35b
+  network: ws
+  ws-opts:
+    path: /rain1226
+    headers:
+      Host: eu02.123450908.xyz
+- name: ⚠️ 🇨🇭CH_25|2.5MB/s|M003-260806
   type: ss
+  server: leviko-ch0322.shopingggg.ir
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: ⚠️ 🇩🇪DE_120|3.4MB/s|M003-260806
+  type: hysteria2
+  server: der.substituteme.space
+  port: 443
+  password: 7ltdv0p-ThUzWHLNKwejOnmWRVfgq7gswzL34GP_7n8
+  tls: true
+  sni: der.substituteme.space
+  up: 100 Mbps
+  down: 200 Mbps
+- alpn:
+  - h2
+  client-fingerprint: firefox
+  grpc-opts:
+    grpc-mode: gun
+    grpc-service-name: mobile.api.Event
+  name: ⚠️ [AutoMerge#060] 🇷🇺 俄罗斯 | RUS 3
+  network: grpc
+  port: 443
+  server: vps3.nemnogogo.com
+  servername: vps3.nemnogogo.com
+  tls: true
+  type: vless
   udp: true
-- name: ⚠️ 🇫🇷 法国 (France) 342 - xiaohe
-  server: 152.228.162.19
+  uuid: 38308ff1-5aa9-494f-a25a-0f2870d56b3e
+- name: ⚠️ 🇵🇱PL_25|2.4MB/s|M003-260806
+  type: vless
+  server: lesson14.schoolpizorbz.xyz
+  port: 443
+  uuid: e894c08a-fecc-46f5-bf03-c95d0274c79d
+  tls: true
+  sni: lesson14.schoolpizorbz.xyz
+  flow: xtls-rprx-vision
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: G465rpA3czwxSTrjkcl0KK6HohO5G8do2MxjcRbULSA
+    short-id: 'd52f9a703c9bf2d9'
+- name: ⚠️ 🇵🇱PL_27|739KB/s|M003-260806
+  type: vless
+  server: lesson7.schoolpizorbz.xyz
+  port: 443
+  uuid: e894c08a-fecc-46f5-bf03-c95d0274c79d
+  tls: true
+  sni: lesson7.schoolpizorbz.xyz
+  flow: xtls-rprx-vision
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: GOhYUjECeb39wHy3zMCWD60tuP2cV3cbONurnmo5TQE
+    short-id: '2e3656d5425ca623'
+- name: ⚠️ 🇵🇱PL_26|3.1MB/s|M003-260806
+  type: vless
+  server: lesson2.schoolpizorbz.xyz
+  port: 443
+  uuid: e894c08a-fecc-46f5-bf03-c95d0274c79d
+  tls: true
+  sni: lesson2.schoolpizorbz.xyz
+  flow: xtls-rprx-vision
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: S8sWDQftwzUiNredawkRmbDxar70w2uX3y1EJISvQBo
+    short-id: 'fd417540c0fab072'
+- name: ⚠️ 🇫🇮FI_29|1.4MB/s|M003-260806
+  type: vless
+  server: lesson5.schoolpizorbz.xyz
+  port: 443
+  uuid: e894c08a-fecc-46f5-bf03-c95d0274c79d
+  tls: true
+  sni: lesson5.schoolpizorbz.xyz
+  flow: xtls-rprx-vision
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: hkbj7k2VDqVjrwQLXhoWIgjUwGOKFJ9Y1gdCv2YGQik
+    short-id: '190004e1840538bf'
+- name: ⚠️ 🇵🇱PL_24|1.2MB/s|M003-260806
+  type: vless
+  server: lesson1.schoolpizorbz.xyz
+  port: 443
+  uuid: e894c08a-fecc-46f5-bf03-c95d0274c79d
+  tls: true
+  sni: lesson1.schoolpizorbz.xyz
+  flow: xtls-rprx-vision
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: AdOl7XVxVk4Yb_tBxjrG-FP5elV_V2MeI_6WVC4H41s
+    short-id: 'd14566fcec627162'
+- name: ⚠️ 🇸🇦SA_1|993KB/s|M002-260618
+  type: vless
+  server: platform102.golnamakcert.top
   port: 80
+  uuid: e13cf851-b4fd-413b-8d49-146e6eb8e5d4
+  network: ws
+  ws-opts:
+    path: /platform102
+    headers:
+      Host: platform102.halalkhor.info
+- name: ⚠️ 🇩🇪 德国 (Germany) 581 - xiaohe
+  server: 72.56.238.135
+  port: 443
   udp: true
   type: vless
-  uuid: f5c47e9c-914a-4a91-a81e-a5a77bc10fc1
-  network: ws
-  ws-opts:
-    path: /vless/
-- name: ⚠️ 🇰🇷KR_52|403KB/s|M003-260806
-  type: vless
-  server: 104.26.13.54
-  port: 443
-  uuid: db906786-8c49-4b17-9182-cea680ef954d
+  uuid: 749b1c56-e658-4bf5-94bd-5c3286a4aed1
   tls: true
-  sni: krc.80782636.xyz
+  servername: ferncrest.gerqix.online
+  skip-cert-verify: false
+  client-fingerprint: firefox
   network: ws
   ws-opts:
-    path: /kw7x2mq9
+    path: /api/de1/stream
     headers:
-      Host: krc.80782636.xyz
-  client-fingerprint: chrome
-- name: ⚠️ 🇺🇸US_535
-  type: vless
-  server: fr-free.fastestrelay.com
-  port: 443
-  uuid: 43BCAE0A-10A6-4003-8615-BD510F4215BA
-  udp: true
-  network: ws
-  ws-opts:
-    path: '%2F700gvl-us-free'
-    headers:
-      Host: fr-free.fastestrelay.com
-  tls: true
-  servername: fr-free.fastestrelay.com
-  client-fingerprint: random
+      Host: bookend.filnex.baby
 - client-fingerprint: chrome
-  name: ⚠️ [NoMoreWalls#090] 🇰🇷[www.v2nodes.com] vless-KR-1...
+  name: ⚠️ [NoMoreWalls#096] 🇰🇷[www.v2nodes.com] vless-KR-1...
   network: ws
   port: 443
   server: krd.80782636.xyz
@@ -751,91 +455,505 @@ proxies:
     headers:
       Host: krd.80782636.xyz
     path: /kw7x2mq9
-- name: ⚠️ JP日本-219
-  type: ss
-  server: 8.216.9.154
-  port: 5555
-  cipher: aes-256-gcm
-  password: '123456'
+- type: vless
+  name: ⚠️ [free18#141] 🇳🇱_荷兰 (21)
+  server: 13.141.36.43
+  port: 443
+  uuid: e894c08a-fecc-46f5-bf03-c95d0274c79d
+  flow: xtls-rprx-vision
   udp: true
-- name: ⚠️ JP日本-263
-  type: ss
-  server: 8.209.221.90
-  port: 5555
-  cipher: aes-256-gcm
-  password: '123456'
+  tls: true
+  servername: 6bf329t.nl18.h1clayd.click
+  sni: 6bf329t.nl18.h1clayd.click
+  skip-cert-verify: true
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: p35RUaaaItuoyNiCrLpGeStBUpEJMSiZ2AajdfhhmiM
+    short-id: '92aee92130b46fe2'
+- name: '⚠️ [NoMoreWalls#031] @OutlineReleasedKey #4'
+  password: 87bb2ac4-b7a1-0001-b11d-2107709ea6cb
+  port: 443
+  server: 136.148.83.69
+  skip-cert-verify: true
+  sni: szqbx-ru-77dc.my-fade.cloud
+  tls: false
+  type: hysteria2
+  up: 100 Mbps
+  down: 200 Mbps
+- name: ⚠️ 🇩🇪 德国 | DEU 11
+  server: ci.cloudof1.ir
+  port: 2082
+  type: vless
+  uuid: b1758b10-8da1-4791-a1b3-44a77deea1ed
+  tls: false
+  servername: ci.cloudof1.ir
+  client-fingerprint: chrome
+  network: tcp
   udp: true
-- name: ⚠️ [zhuhaiuk#013] CN - zhuhai.uk
-  type: vmess
-  server: 106.15.107.224
-  port: 54321
-  uuid: f4587104-415d-468a-b50f-3b9d22d3386d
-  alterId: 0
-  cipher: auto
-  network: http
-- name: ⚠️ JP日本-353
-  type: ss
-  server: 8.209.199.75
-  port: 5555
-  cipher: aes-256-gcm
-  password: '123456'
+- name: ⚠️ 🇨🇦 加拿大 (Canada) 379 - aceo
+  server: 510.150333.xyz
+  port: 21004
   udp: true
-- name: ⚠️ JP日本-443
-  type: ss
-  server: 8.209.249.190
-  port: 5555
-  cipher: aes-256-gcm
-  password: '123456'
+  type: vless
+  uuid: 67952583-8572-42e1-943d-0602794f885b
+  tls: true
+  reality-opts:
+    public-key: IRaSB0ImgMO7fsrIbh9i3Pz-bgo5F1jKeC51Fpfs9AA
+    short-id: '4e0418d648f86141'
+  servername: www.cloudflare.com
+  client-fingerprint: chrome
+- name: ⚠️ 🇨🇦 加拿大 (Canada) 592 - xiaohe
+  server: 510.150333.xyz
+  port: 21001
   udp: true
-- name: ⚠️ JP日本-311
+  type: vless
+  uuid: 67952583-8572-42e1-943d-0602794f885b
+  tls: true
+  reality-opts:
+    public-key: IRaSB0ImgMO7fsrIbh9i3Pz-bgo5F1jKeC51Fpfs9AA
+    short-id: 'a51c3ccb2320024a'
+  servername: www.cloudflare.com
+  client-fingerprint: chrome
+- name: ⚠️ 🇨🇦 加拿大 (Canada) 612 - xiaohe
+  server: 510.150333.xyz
+  port: 21003
+  udp: true
+  type: vless
+  uuid: 67952583-8572-42e1-943d-0602794f885b
+  tls: true
+  reality-opts:
+    public-key: IRaSB0ImgMO7fsrIbh9i3Pz-bgo5F1jKeC51Fpfs9AA
+    short-id: 'f3602a3a1cf928b7'
+  servername: www.cloudflare.com
+  client-fingerprint: chrome
+- name: ⚠️ [zhuhaiuk#029] VN - zhuhai.uk 02
+  type: socks5
+  server: 221.133.22.51
+  port: 62000
+  username: KUs4xRXd
+  password: 480w0Yy4
+- name: ⚠️ [zhuhaiuk#028] VN - zhuhai.uk
+  type: socks5
+  server: 221.133.22.195
+  port: 62000
+  username: KUs4xRXd
+  password: 480w0Yy4
+- name: ⚠️ 🇨🇦 加拿大 (Canada) 605 - xiaohe
+  server: 510.150333.xyz
+  port: 21002
+  udp: true
+  type: vless
+  uuid: 67952583-8572-42e1-943d-0602794f885b
+  tls: true
+  reality-opts:
+    public-key: IRaSB0ImgMO7fsrIbh9i3Pz-bgo5F1jKeC51Fpfs9AA
+    short-id: 'd9a6b52e98121db2'
+  servername: www.cloudflare.com
+  client-fingerprint: chrome
+- name: ⚠️ [freeSub#037] A🟢🇹🇭res[💬🐙🔍]_dokng.com_441fecdf
+  password: fAgE2jqK
+  port: 42000
+  server: 151.246.108.69
+  type: socks5
+  username: h87527jJ
+- name: ⚠️ 🇩🇪DE_140|231KB/s|M003-260806
+  type: ss
+  server: 8.209.80.17
+  port: 443
+  cipher: 2022-blake3-chacha20-poly1305
+  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
+- name: ⚠️ 🇩🇪 德国 | DEU 13
+  server: 135.126.21.107
+  port: 443
+  type: hysteria2
+  password: 6ac6d17d-040c-4fab-940e-8f5d72c3fed6
+  auth: 6ac6d17d-040c-4fab-940e-8f5d72c3fed6
+  sni: de2-balance.rezproffx.ru
+  skip-cert-verify: true
+  up: 100 Mbps
+  down: 200 Mbps
+- name: ⚠️ 🇫🇮FI_23|627KB/s|M003-260806
+  type: vless
+  server: mail1.besttotaldns.com
+  port: 443
+  uuid: da14e323-6af7-406f-a5c2-1eb7975ada8b
+  tls: true
+  sni: mail1.besttotaldns.com
+  flow: xtls-rprx-vision
+  client-fingerprint: chrome
+- name: ⚠️ [zhuhaiuk#009] NL - zhuhai.uk 04
+  type: vless
+  server: 8a2e72t.nl20.h1clayd.shop
+  port: 443
+  uuid: 4201786b-d99b-4147-a5f0-20d47acddb81
+  flow: xtls-rprx-vision
+  tls: true
+  servername: 8a2e72t.nl20.h1clayd.shop
+  skip-cert-verify: true
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: VZS639V1i-35g7VXb9EoTYL-Srm7858sxcvFAunncmA
+    short-id: '8d0d0679f42ffd98'
+- name: ⚠️ 🇦🇺 澳大利亚 (Australia) 598 - xiaohe
+  server: 46.250.246.11
+  port: 8443
+  udp: true
+  type: vless
+  uuid: 591e7de6-f2dd-4ff9-ae21-8e00d5affa2a
+  tls: true
+  servername: 46-250-246-11.sslip.io
+  skip-cert-verify: false
+  client-fingerprint: firefox
+  network: ws
+  ws-opts:
+    path: /vpn-live
+    headers:
+      Host: 46-250-246-11.sslip.io
+- type: vless
+  name: ⚠️ [free18#135] 🇩🇪_德国 (29)
+  server: 7aa271t.es9.h1clayd.click
+  port: 443
+  uuid: 4201786b-d99b-4147-a5f0-20d47acddb81
+  flow: xtls-rprx-vision
+  udp: true
+  tls: true
+  servername: 7aa271t.es9.h1clayd.click
+  sni: 7aa271t.es9.h1clayd.click
+  skip-cert-verify: true
+  client-fingerprint: qq
+  reality-opts:
+    public-key: ZSmetD4e9QG5CiXhniHg5HJB68L4kwbgAkJmMHtVwEE
+    short-id: '42426c882c5fcd41'
+- type: vless
+  name: ⚠️ [free18#165] 🇯🇵_日本 (8)
+  server: jp2chat.xyy123.win
+  port: 443
+  uuid: 218345b7-3589-4c5e-9c6c-15a6c2de6895
+  flow: xtls-rprx-vision
+  udp: true
+  tls: true
+  servername: blog.api.www.cloudflare.com
+  sni: blog.api.www.cloudflare.com
+  skip-cert-verify: true
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: I4sC7wO_OjKQcby3249aC1qGAmoMgHEFtRUvoLUy2yc
+    short-id: 'c92cbef726ee8169'
+- name: ⚠️ 🇫🇮FI_30|688KB/s|M003-260806
+  type: vless
+  server: lesson9.schoolpizorbz.xyz
+  port: 443
+  uuid: e894c08a-fecc-46f5-bf03-c95d0274c79d
+  tls: true
+  sni: lesson9.schoolpizorbz.xyz
+  flow: xtls-rprx-vision
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: LkXRut71yrHguNpmKfCrLITrAxk7amJiI2npZ4jRYx8
+    short-id: '06df4d3e93672c24'
+- name: ⚠️ 🇬🇧GB_25|1.4MB/s|A004-260618
+  type: vless
+  server: uk1.connectsuite.org
+  port: 443
+  uuid: fda89998-7e9a-4494-857a-cd0d00661b58
+  tls: true
+  sni: uk1.connectsuite.org
+  network: ws
+  ws-opts:
+    path: /cdn-cgi/ws
+  client-fingerprint: chrome
+- name: ⚠️ 🇨🇭CH_27|765KB/s|M003-260806
+  type: ss
+  server: leviko-ch7340.shopingggg.ir
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: ⚠️ JP日本-236
   type: ss
   server: 8.209.249.205
   port: 5555
   cipher: aes-256-gcm
   password: '123456'
   udp: true
-- name: ⚠️ JP日本-395
+- name: ⚠️ 🇳🇱 荷兰 | NLD 2
+  server: 185.16.110.62
+  port: 2052
+  type: vless
+  uuid: 85432578-96fd-4613-a255-e235a81cc94b
+  tls: false
+  network: ws
+  ws-opts:
+    path: /?ed=2052
+    headers:
+      Host: cd90.u8o.lol
+  udp: true
+- name: ⚠️ JP日本-333
   type: ss
-  server: 8.216.8.135
+  server: 8.209.222.150
   port: 5555
   cipher: aes-256-gcm
   password: '123456'
   udp: true
-- name: ⚠️ JP日本-437
+- name: ⚠️ 🇳🇱NL_243|410KB/s|M003-260806
   type: ss
-  server: 47.74.0.207
+  server: 108.181.122.170
+  port: 443
+  cipher: chacha20-ietf-poly1305
+  password: CJmTCCx7Ltud
+- name: ⚠️ JP日本-314
+  type: ss
+  server: 8.216.10.204
   port: 5555
   cipher: aes-256-gcm
   password: '123456'
   udp: true
-- name: ⚠️ JP日本-560
+- cipher: chacha20-ietf-poly1305
+  name: ⚠️ [AutoMerge#036] 🇪🇪EE_2|2.2MB/s
+  password: 104243d8a410f4e54013b7fdb57c4b688d929c7b5b89e86b
+  plugin: v2ray-plugin
+  plugin-opts:
+    host: estonia.astroapps.io
+    mode: websocket
+    path: /fd3f56f3dc9f5ceca7e57ecd
+    tls: true
+  port: 443
+  server: estonia.astroapps.io
   type: ss
-  server: 8.216.16.102
+  udp: true
+- name: ⚠️ JP日本-342
+  type: ss
+  server: 8.216.18.189
   port: 5555
   cipher: aes-256-gcm
   password: '123456'
   udp: true
-- name: ⚠️ JP日本-866
+- name: ⚠️ JP日本-198
+  type: ss
+  server: 47.74.17.125
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
+- type: hysteria
+  name: ⚠️ [ermaozi#001] 🇺🇸_US_美国_IPV4
+  server: 137.175.82.42
+  port: 20022
+  password: dongtaiwang.com
+  tls: true
+  servername: bing.com
+  sni: bing.com
+  skip-cert-verify: true
+  alpn:
+  - h3
+  up: '20'
+  down: '20'
+  auth-str: dongtaiwang.com
+- name: ⚠️ JP日本-230
+  type: ss
+  server: 8.211.132.94
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
+- name: ⚠️ JP日本-350
+  type: ss
+  server: 47.91.15.175
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
+- name: ⚠️ JP日本-248
   type: ss
   server: 8.216.9.217
   port: 5555
   cipher: aes-256-gcm
   password: '123456'
   udp: true
-- name: ⚠️ JP日本-922
+- name: ⚠️ JP日本-129
+  type: ss
+  server: 8.211.174.191
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
+- name: ⚠️ JP日本-362
+  type: ss
+  server: 8.216.5.89
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
+- name: ⚠️ JP日本-140
+  type: ss
+  server: 47.74.9.21
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
+- name: ⚠️ JP日本-330
+  type: ss
+  server: 8.216.18.167
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
+- name: ⚠️ JP日本-496
+  type: ss
+  server: 8.216.5.230
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
+- name: ⚠️ JP日本-270
+  type: ss
+  server: 8.216.14.94
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
+- name: ⚠️ JP日本-304
+  type: ss
+  server: 8.216.4.158
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
+- name: ⚠️ JP日本-453
+  type: ss
+  server: 8.216.3.83
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
+- client-fingerprint: chrome
+  name: ⚠️ [freeSub#045] A🟢🇮🇳res[🤖💬📺🎵]_dokng.com_60704389
+  network: ws
+  packet-encoding: xudp
+  port: 443
+  server: xray-dmr3b3hy-calm-maple-7.cloady.io
+  servername: xray-dmr3b3hy-calm-maple-7.cloady.io
+  tls: true
+  type: vless
+  uuid: 06a5afa1-2bbc-a5d1-1770-becd1089c636
+  ws-opts:
+    headers:
+      Host: xray-dmr3b3hy-calm-maple-7.cloady.io
+    path: /0175469f14317d82
+  x-toolall-mihomo: true
+- name: ⚠️ JP日本-93
+  type: ss
+  server: 47.91.2.13
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
+- name: ⚠️ JP日本-194
+  type: ss
+  server: 8.216.8.176
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
+- name: ⚠️ 🇭🇰 香港 | HKG 4
+  server: 143.20.71.68
+  port: 28014
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: abc62f00-95a8-4c2e-a85d-36a2cdc977da
+- name: ⚠️ 🇯🇵 日本 | JPN
+  server: jp.777678.xyz
+  port: 43812
+  type: hysteria2
+  password: nDEKfD96Ue
+  auth: nDEKfD96Ue
+  sni: jp.777678.xyz
+  skip-cert-verify: true
+  up: 100 Mbps
+  down: 200 Mbps
+- name: ⚠️ JP日本-242
+  type: ss
+  server: 8.216.16.98
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
+- name: ⚠️ JP日本-484
   type: ss
   server: 8.216.4.146
   port: 5555
   cipher: aes-256-gcm
   password: '123456'
   udp: true
-- name: ⚠️ 🇸🇬SG_81|1.0MB/s|M003-260806
+- name: ⚠️ JP日本-207
+  type: ss
+  server: 8.216.9.41
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
+- name: ⚠️ 🇯🇵 日本 (Japan) 29
+  server: 8.216.7.48
+  port: 5555
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: '123456'
+- name: ⚠️ JP日本-420
+  type: ss
+  server: 8.216.1.127
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
+- name: ⚠️ JP日本-294
+  type: ss
+  server: 8.211.174.60
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
+- name: ⚠️ 🇸🇬SG_99|952KB/s|M003-260806
   type: ss
   server: leviko-sg3063.shopingggg.ir
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: ⚠️ 🇸🇬SG_1|1009KB/s|A004-260618
+- name: ⚠️ JP日本-457
+  type: ss
+  server: 8.216.18.170
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
+- name: ⚠️ JP日本-483
+  type: ss
+  server: 47.91.29.60
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
+- name: ⚠️ 🇸🇬 新加坡 (Singapore) 541 - xiaohe
+  server: 8.222.172.146
+  port: 54327
+  udp: true
+  type: vmess
+  uuid: 8a3d03bc-9b35-43b4-d901-c8531f2bbc6d
+  alterId: 0
+  cipher: auto
+  network: ws
+  ws-opts:
+    path: /pages
+- name: ⚠️ 🇸🇬 新加坡 (Singapore) 538 - xiaohe
+  server: 172.236.145.200
+  port: 119
+  udp: true
+  type: vless
+  uuid: e084837e-c738-4ce5-b691-cf4637356cd6
+  tls: true
+  servername: whatsapp.net
+  skip-cert-verify: true
+  client-fingerprint: chrome
+- name: ⚠️ 🇸🇬SG_3|1020KB/s|M002-260618
   type: vmess
   server: ww11.levikogjgfdd.ir
   port: 18000
@@ -843,7 +961,42 @@ proxies:
   alterId: 0
   cipher: auto
   tls: false
-- name: ⚠️ 🇸🇬SG_76|614KB/s|A004-260618
+- name: ⚠️ JP日本-366
+  type: ss
+  server: 8.216.11.25
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
+- name: ⚠️ 🇯🇵 日本 | JPN 3
+  server: jp2music.xyy123.win
+  port: 443
+  type: vless
+  uuid: 330a570e-c0ba-4a9d-8e37-d20540cc8eaa
+  tls: true
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: KBPuCiAKJQQtlsodm5MIBFfYf-TGsrjCK5GGJzJJli4
+    short-id: '6a3c0a718181'
+  servername: stg.nvbugspro.nvidia.com
+  client-fingerprint: chrome
+  network: tcp
+  udp: true
+- name: ⚠️ 🇯🇵 日本 | JPN 2
+  server: jp2game.xyy123.win
+  port: 443
+  type: vless
+  uuid: 330a570e-c0ba-4a9d-8e37-d20540cc8eaa
+  tls: true
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: KBPuCiAKJQQtlsodm5MIBFfYf-TGsrjCK5GGJzJJli4
+    short-id: '6a3c0a718181'
+  servername: stg.nvbugspro.nvidia.com
+  client-fingerprint: chrome
+  network: tcp
+  udp: true
+- name: ⚠️ 🇸🇬SG_95|568KB/s|A004-260618
   type: vless
   server: support.zoom.us
   port: 8080
@@ -853,14 +1006,41 @@ proxies:
     path: /
     headers:
       Host: free.nadun.store
-- name: ⚠️ JP日本-464
+- name: ⚠️ JP日本-407
   type: ss
-  server: 47.74.40.243
+  server: 8.216.9.154
   port: 5555
   cipher: aes-256-gcm
   password: '123456'
   udp: true
-- name: ⚠️ 🇸🇬SG_84|277KB/s|M003-260806
+- name: ⚠️ JP日本-217
+  type: ss
+  server: 47.74.41.139
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
+- name: ⚠️ JP日本-422
+  type: ss
+  server: 47.245.42.226
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
+- name: ⚠️ JP日本-141
+  type: ss
+  server: 8.216.8.135
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
+- name: ⚠️ 🇯🇵JP_59|245KB/s|A001-260618
+  type: ss
+  server: 47.74.49.154
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+- name: ⚠️ 🇸🇬SG_100|212KB/s|M003-260806
   type: vless
   server: 172.66.40.229
   port: 8443
@@ -873,144 +1053,164 @@ proxies:
     headers:
       Host: highspeed.sahanwickramasinghe.com
   client-fingerprint: chrome
-- name: ⚠️ JP日本-584
+- name: ⚠️ 🇭🇰HK_79|156KB/s|C001-260618
   type: ss
-  server: 8.211.174.191
-  port: 5555
-  cipher: aes-256-gcm
-  password: '123456'
-  udp: true
-- name: ⚠️ JP日本-480
-  type: ss
-  server: 8.209.253.213
-  port: 5555
-  cipher: aes-256-gcm
-  password: '123456'
-  udp: true
-- name: ⚠️ JP日本-684
-  type: ss
-  server: 8.216.9.151
-  port: 5555
-  cipher: aes-256-gcm
-  password: '123456'
-  udp: true
-- name: ⚠️ JP日本-441
-  type: ss
-  server: 47.245.42.226
-  port: 5555
-  cipher: aes-256-gcm
-  password: '123456'
-  udp: true
-- name: ⚠️ 🇯🇵JP_28|694KB/s|F003-260618
-  type: ss
-  server: 8.209.197.190
-  port: 5555
-  cipher: aes-256-gcm
-  password: '123456'
-- name: ⚠️ JP日本-316
-  type: ss
-  server: 47.91.29.60
-  port: 5555
-  cipher: aes-256-gcm
-  password: '123456'
-  udp: true
-- name: ⚠️ 香港 43
+  server: waic.pro.main.sys-metric-report.com
+  port: 28014
+  cipher: chacha20-ietf-poly1305
+  password: abc62f00-95a8-4c2e-a85d-36a2cdc977da
+- name: ⚠️ 🇸🇬SG_76|501KB/s|M003-260806
   type: vless
-  server: hk3n.wxgqlfx.vip
-  port: 35193
-  uuid: 35cbae61-ee10-4cb9-abb8-4950b35e9851
-  udp: true
-  network: tcp
+  server: 185.220.68.226
+  port: 20205
+  uuid: 282733b7-3cd4-4fa3-b6bd-beff60052f31
   tls: true
-  servername: www.apple.com
-  flow: xtls-rprx-vision
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: d_pn_DMaIxhCkNh80h0Mc7nP94hrlN--I8liOIREDxE
-    short-id: 'e8daed2d'
-- name: ⚠️ 🇭🇰 中国香港 (Hong Kong) 686 - xiaohe
-  server: 185.71.216.94
-  port: 2091
-  udp: true
-  type: vless
-  uuid: c4d6567e-c46e-410f-95ab-ac3a61e030f3
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: 1N6AW5YuEwBoYcZK5KuugDzBHsa0NKZMT8QI-EmyL0k
-    short-id: '08a4b1f473932632'
-  servername: www.apple.com
-  client-fingerprint: chrome
-- name: ⚠️ 🇰🇷KR_53|377KB/s|M003-260806
-  type: vless
-  server: 162.159.160.73
-  port: 443
-  uuid: db906786-8c49-4b17-9182-cea680ef954d
-  tls: true
-  sni: krc.80782636.xyz
+  sni: 7nnoiou0z.3xn99hzq2sh7iekktpkeq7rofs3qc8iohrqs4pb9p.workers.dev
   network: ws
   ws-opts:
-    path: /kw7x2mq9
+    path: /@Marisa_kristi
     headers:
-      Host: krc.80782636.xyz
+      Host: 7nnoiou0z.3xn99hzq2sh7iekktpkeq7rofs3qc8iohrqs4pb9p.workers.dev
   client-fingerprint: chrome
-- name: ⚠️ [Eternity#093] 🇬🇧GB-141.98.101.179-0217 | 0.044MB
-  server: 141.98.101.179
-  port: 443
+- name: ⚠️ JP日本-303
   type: ss
-  cipher: aes-128-gcm
-  password: shadowsocks
-- name: ⚠️ 🇺🇸 美国 (United States) 165 - xiaohe
-  server: 38.22.17.197
-  port: 1270
+  server: 47.74.24.29
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
   udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: ⚠️ 🇺🇸 美国 (United States) 149 - xiaohe
-  server: 167.88.63.37
-  port: 1270
+- name: ⚠️ JP日本-466
+  type: ss
+  server: 8.216.14.14
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
   udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
+- name: ⚠️ 🇯🇵JP_60|574KB/s|B006-260618
+  type: ss
+  server: 8.216.19.169
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+- name: ⚠️ JP日本-460
+  type: ss
+  server: 8.209.196.11
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
+- name: ⚠️ JP日本-227
+  type: ss
+  server: 8.216.15.46
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
+- name: ⚠️ 🇯🇵JP_54|75KB/s|F003-260618
+  type: ss
+  server: 8.216.17.86
+  port: 6666
+  cipher: aes-256-gcm
+  password: '123456'
+- name: ⚠️ 🇯🇵JP_43|94KB/s|M003-260806
+  type: vless
+  server: 131.143.214.224
+  port: 443
+  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
   tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: ⚠️ 🇺🇸US_756|1.4MB/s
+  sni: jp3.yohototo.top
+  network: ws
+  ws-opts:
+    path: /tyxyws
+    headers:
+      Host: jp3.yohototo.top
+  client-fingerprint: unsafe
+- name: ⚠️ JP日本-396
+  type: ss
+  server: 8.216.8.185
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
+- name: ⚠️ 🇯🇵JP_48|104KB/s|M003-260806
+  type: vless
+  server: 216.167.127.197
+  port: 443
+  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
+  tls: true
+  sni: jp3.yohototo.top
+  network: ws
+  ws-opts:
+    path: /tyxyws
+    headers:
+      Host: jp3.yohototo.top
+  client-fingerprint: unsafe
+- name: ⚠️ 🇯🇵JP_44|78KB/s|B007-260618
+  type: vless
+  server: 103.201.131.202
+  port: 2053
+  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
+  tls: true
+  sni: jp3.yohototo.top
+  network: ws
+  ws-opts:
+    path: /tyxyws
+    headers:
+      Host: jp3.yohototo.top
+  client-fingerprint: unsafe
+- type: vless
+  name: ⚠️ [free18#159] 🇰🇷_韩国 (4)
+  server: w.fugui.us
+  port: 443
+  uuid: 21096a6d-88df-49c7-8882-d09e73b4da95
+  flow: xtls-rprx-vision
+  udp: true
+  tls: true
+  servername: w.fugui.us
+  sni: w.fugui.us
+  skip-cert-verify: true
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: J2yp_4F_8h4hHTntLf3URZRrdScOhOPOt1ct9LZJ5n4
+    short-id: '9cab9354c40d5f68'
+- name: ⚠️ 🇰🇷 韩国 (South Korea) 647 - xiaohe
+  server: 8.220.244.33
+  port: 7788
+  udp: true
   type: hysteria2
-  server: 194.87.224.137
-  port: 14443
-  password: lvu_3390f238bef4e3058ac47c87473755cf_07cd5acf7265adf5c1210040ca46facf:np2.1.HJjJucZ0-OZZUq5Njkl48v1gYx7ol9rXjxYXZUxrQdM
-  tls: true
-  sni: n37.neproxy.net
+  password: c8aa4ba6a243ddfdeb67515aa849624b
+  sni: www.ddsos.cc
+  skip-cert-verify: false
   up: 100 Mbps
   down: 200 Mbps
-- name: ⚠️ 🇺🇸 美国 | USA 6
-  server: 3.219.184.102
-  port: 443
+- name: ⚠️ 🇺🇸US_413|608KB/s|M003-260806
   type: vless
-  uuid: a5b1d16b-719b-4bd6-9d7b-fe6d84607da9
+  server: kuruish.org
+  port: 443
+  uuid: 03fcc618-b93d-6796-6aed-8a38c975d581
   tls: true
-  alpn:
-  - h2
-  servername: fortuna.masynbazar.ru
+  sni: kuruish.org
   client-fingerprint: chrome
-  network: xhttp
-  xhttp-opts:
-    path: /
-  udp: true
-- name: ⚠️ 🇺🇸US_577|1.3MB/s|S001-260618
+- name: ⚠️ 🇺🇸US_437|136KB/s|K001-260618
   type: socks5
-  server: 69.55.49.177
-  port: 38182
+  server: 209.50.255.91
+  port: 1080
   password: Og==
 - name: ⚠️ 🇺🇸 美国 | USA 5
+  server: fctwi.xiaoyan.io
+  port: 16648
+  type: vmess
+  uuid: 967fbc94-fccd-46c2-9241-be92d4906186
+  alterId: 0
+  cipher: auto
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: 86714acc4cc5924e812db1c117db832f.mobgslb.tbcache.com
+- name: ⚠️ 🇺🇸 美国 | USA 3
   server: 162.35.101.177
   port: 443
   type: vless
@@ -1025,47 +1225,6 @@ proxies:
   grpc-opts:
     grpc-mode: gun
     grpc-service-name: 99f2107b03f8
-- name: ⚠️ 🇺🇸US_512
-  type: vless
-  server: 153.56.230.6
-  port: 443
-  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
-  udp: true
-  network: grpc
-  grpc-opts:
-    grpc-service-name: 99f2107b03f8
-  tls: true
-  servername: 0592efg.us8.h1clayd.click
-  client-fingerprint: edge
-  reality-opts:
-    public-key: cO3wYHISTeorXcM8ffaDCDdqZ-olBQL-GyZqb-W7rTk
-    short-id: 'bd8f712209a9c283'
-- name: ⚠️ 🇺🇸 美国 | USA 2
-  server: 23.237.202.252
-  port: 443
-  type: vless
-  uuid: 0173d52e-8e1b-4681-831e-11529677b72f
-  tls: true
-  alpn:
-  - h2
-  servername: id-0173d52e.vmagnum.win
-  client-fingerprint: chrome
-  network: xhttp
-  xhttp-opts:
-    path: /
-    mode: auto
-  udp: true
-- name: ⚠️ 未知 VLESS-644 | free-nodes
-  type: vless
-  server: 3h-unitedstates1.09vpn.com
-  port: 80
-  uuid: 18cf8db1-9f86-43f7-baa0-382efb7f2dfa
-  udp: true
-  network: ws
-  ws-opts:
-    path: '%2Fvless%2F'
-    headers:
-      Host: ''
 - name: ⚠️ hysteria2-1853501557
   password: b0917015b656b3dd2286b5633af0c5c1
   port: 50160
@@ -1075,54 +1234,258 @@ proxies:
   type: hysteria2
   up: 100 Mbps
   down: 200 Mbps
-- name: ⚠️ 🇩🇪DE_128|4.4MB/s|M003-260806
-  type: trojan
-  server: leviko-de5094.shopingggg.ir
+- name: ⚠️ trojan-1924748552
+  password: 242a3d8eee5e4ed1a6bfa4141d549a25
   port: 443
-  password: 0ab6c98dae3b48e8b9c4a776b6c9c19a
+  server: www.findlocaljobnetworkandbuildcommunityconnections.com
+  skip-cert-verify: true
+  sni: ''
+  type: trojan
+  udp: true
+- cipher: chacha20-ietf
+  name: ⚠️ xx|0291|puddincat07@Telegram
+  obfs: tls1.2_ticket_auth
+  obfsparam: ''
+  password: dongtaiwang.com
+  port: 33336
+  protocol: auth_chain_a
+  protocolparam: ''
+  server: ssr2.762988.xyz
+  type: ssr
+  udp: true
+- name: ⚠️ 🇳🇱NL_101|3.3MB/s|A004-260618
+  type: hysteria2
+  server: promo.betust.net
+  port: 443
+  password: d4ca9415f0eac7897472e1e5b86d2e96
   tls: true
-  sni: courses.iloverussia2026.com
+  sni: promo.betust.net
+  up: 100 Mbps
+  down: 200 Mbps
+- name: ⚠️ 🇰🇷KR_43|566KB/s|M003-260806
+  type: vmess
+  server: 146.56.112.110
+  port: 8888
+  uuid: e7c302f3-90d6-42dd-9d7d-94a3683a3707
+  alterId: 0
+  cipher: auto
+  tls: false
+- name: ⚠️ 🇳🇱 荷兰 | NLD 5
+  server: xinnusvpn.duckdns.org
+  port: 8443
+  type: vless
+  uuid: c90395e6-2140-47ad-a54d-9b166729d3ef
+  tls: true
+  servername: xinnusvpn.duckdns.org
   client-fingerprint: chrome
-- name: ⚠️ 🇩🇪DE_100|1.2MB/s|M003-260806
+  network: ws
+  ws-opts:
+    path: /wsnl
+    headers:
+      Host: xinnusvpn.duckdns.org
+  udp: true
+- name: ⚠️ 🇩🇪DE_73|1.1MB/s|M003-260806
   type: vless
   server: 104.26.0.1
   port: 2052
   uuid: 5744e593-1cc8-48fa-b8ca-57cd494fe35b
-  sni: eu02.123450908.xyz
   network: ws
   ws-opts:
     path: /rain1226
     headers:
       Host: eu02.123450908.xyz
-- name: ⚠️ 🇫🇷FR_157|1.1MB/s|M003-260806
+- name: ⚠️ 🇩🇪DE_83|486KB/s|B007-260618
   type: vless
-  server: leviko-us6278.shopingggg.ir
-  port: 8443
-  uuid: 53bbdad4-2f4e-45db-8df4-fa491a6a7227
-  tls: true
-  sni: freeceshi6.frii.site
+  server: 104.21.63.142
+  port: 2052
+  uuid: 5744e593-1cc8-48fa-b8ca-57cd494fe35b
+  network: ws
+  ws-opts:
+    path: /rain1226
+    headers:
+      Host: eu02.123450908.xyz
+- name: ⚠️ 🇳🇱 荷兰 (Netherlands) 375 - xiaohe
+  server: 51.15.16.68
+  port: 8445
+  udp: true
+  type: hysteria2
+  password: capadmae6e0190:moJK4Js1rEdUv1eWIqyjX1QB
+  sni: vpn.local
+  skip-cert-verify: true
+  obfs: salamander
+  obfs-password: HVD1C0uyo38mMz8B
+  up: 100 Mbps
+  down: 200 Mbps
+- name: ⚠️ 🇫🇷FR_161|156KB/s|M003-260806
+  type: vless
+  server: 188.114.99.137
+  port: 80
+  uuid: c762af05-2e92-4133-bc30-8cf45dd40a28
   network: ws
   ws-opts:
     path: /
     headers:
-      Host: freeceshi6.frii.site
+      Host: suh.cryptofront.uk
+- name: ⚠️ 🇩🇪DE_101|1.1MB/s|M003-260806
+  type: vless
+  server: 68.183.72.92
+  port: 443
+  uuid: bf14dc50-e9f2-49fd-8642-620446edeafb
+  tls: true
+  sni: v1-24z.pages.dev
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: v1-24z.pages.dev
   client-fingerprint: chrome
-- name: ⚠️ 🇱🇮 LI_03
-  server: nemazu.grandserver8.ir
-  port: 8445
+- name: ⚠️ 🇳🇱NL_234|4.6MB/s|M003-260806
   type: hysteria2
-  password: AIbXqmbagi8c_pPQF8UkyQRgAlGbk5aT
-  auth: AIbXqmbagi8c_pPQF8UkyQRgAlGbk5aT
-  sni: donige.grandserver8.ir
-  skip-cert-verify: true
-  alpn:
-  - h3
-  obfs: salamander
-  obfs-password: 5wnhum8v8a5f8m9z
+  server: 185.200.199.179
+  port: 54706
+  password: Cqx5aT9Zux
+  tls: true
+  sni: 185.200.199.179
   up: 100 Mbps
   down: 200 Mbps
-- name: ⚠️ 🇰🇷 韩国 | KOR 3
-  server: 130.94.30.242
+- name: ⚠️ 🇳🇱NL_246|582KB/s|M003-260806
+  type: vless
+  server: ev.zoom.us
+  port: 8443
+  uuid: c9b4fb55-1634-436f-beb7-3b1db5b0131d
+  tls: true
+  sni: free-server.techsonic.dev
+  network: ws
+  ws-opts:
+    path: /free-server.techsonic.dev
+    headers:
+      Host: free-server.techsonic.dev
+  client-fingerprint: chrome
+- name: ⚠️ 🇩🇪DE_74|589KB/s|B007-260618
+  type: vless
+  server: 172.67.146.84
+  port: 2052
+  uuid: 5744e593-1cc8-48fa-b8ca-57cd494fe35b
+  network: ws
+  ws-opts:
+    path: /rain1226
+    headers:
+      Host: eu02.123450908.xyz
+- name: ⚠️ 🇩🇪 德国 | DEU 6
+  server: prairie.moltex.click
+  port: 443
+  type: vless
+  uuid: 749b1c56-e658-4bf5-94bd-5c3286a4aed1
+  tls: true
+  alpn:
+  - h2
+  - http/1.1
+  servername: alderpond.moltex.click
+  client-fingerprint: firefox
+  network: xhttp
+  xhttp-opts:
+    path: /api/de2/sync
+    host: prairie.moltex.click
+    mode: auto
+  udp: true
+- name: ⚠️ 🇩🇪 德国 | DEU 2
+  server: sunfield.moltex.click
+  port: 443
+  type: vless
+  uuid: 749b1c56-e658-4bf5-94bd-5c3286a4aed1
+  tls: true
+  alpn:
+  - h2
+  - http/1.1
+  servername: fennel.moltex.click
+  client-fingerprint: firefox
+  network: xhttp
+  xhttp-opts:
+    path: /api/de1/sync
+    host: sunfield.moltex.click
+    mode: auto
+  udp: true
+- name: ⚠️ 🇬🇧GB_30|1.5MB/s|K001-260618
+  type: socks5
+  server: 157.90.113.23
+  port: 9052
+  password: Og==
+- name: ⚠️ 🇨🇭CH_26|322KB/s|M003-260806
+  type: ss
+  server: leviko-ch5965.shopingggg.ir
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: ⚠️ 🇬🇧 英国 | GBR 2
+  server: 136.148.83.70
+  port: 443
+  type: vless
+  uuid: 00000000-0000-0001-0000-000000000000
+  tls: true
+  servername: aszbk-ru-78dc.my-fade.cloud
+  client-fingerprint: qq
+  network: tcp
+  udp: true
+- name: ⚠️ 🇩🇪 德国 | DEU 12
+  server: copperplate.gerqix.online
+  port: 443
+  type: vless
+  uuid: 749b1c56-e658-4bf5-94bd-5c3286a4aed1
+  tls: true
+  alpn:
+  - h2
+  - http/1.1
+  servername: copperplate.gerqix.online
+  client-fingerprint: firefox
+  network: xhttp
+  xhttp-opts:
+    path: /api/de6/sync
+    host: copperplate.gerqix.online
+    mode: auto
+  udp: true
+- name: ⚠️ 🇷🇺 俄罗斯 | RUS 2
+  server: leviko-ru0640.shopingggg.ir
+  port: 443
+  type: vless
+  uuid: 38308ff1-5aa9-494f-a25a-0f2870d56b3e
+  tls: true
+  alpn:
+  - h2
+  servername: vps3.nemnogogo.com
+  client-fingerprint: firefox
+  network: grpc
+  grpc-opts:
+    grpc-mode: gun
+    grpc-service-name: mobile.api.Event
+  udp: true
+- name: ⚠️ 🇩🇪DE_54|3.0MB/s|B007-260618
+  type: vless
+  server: 71b840t.de7.h1clayd.click
+  port: 443
+  uuid: 26843758-24de-4f76-b5d0-624038e353c4
+  tls: true
+  sni: 71b840t.de7.h1clayd.click
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: 3wFF83gtIA0sXj-6GGCAa--oQbSr0MVUj0FBc-0QmiE
+    short-id: 'e572b6579ea525d4'
+- name: ⚠️ 🇩🇪 德国 | DEU 7
+  server: cobblestone.merlano.monster
+  port: 443
+  type: vless
+  uuid: 749b1c56-e658-4bf5-94bd-5c3286a4aed1
+  tls: true
+  alpn:
+  - h2
+  servername: cobblestone.merlano.monster
+  client-fingerprint: firefox
+  network: grpc
+  grpc-opts:
+    grpc-mode: gun
+    grpc-service-name: glush.de5.v1
+  udp: true
+- name: ⚠️ 🇮🇩 印尼 | IDN
+  server: 130.94.95.126
   port: 443
   type: vless
   uuid: ed94398f-893f-40c6-b14c-bf02b5f6be16
@@ -1134,28 +1497,211 @@ proxies:
   servername: navi.bankrate.com
   client-fingerprint: chrome
   network: tcp
-- name: ⚠️ 🇷🇴 罗马尼亚 | ROU
-  server: 193.168.140.228
+- name: ⚠️ 🇰🇷KR_36|211KB/s|R002-260618
+  type: socks5
+  server: 183.106.215.208
+  port: 1080
+  password: Og==
+- name: ⚠️ 🇫🇷FR_62|705KB/s|M003-260806
+  type: vless
+  server: 188.114.98.0
+  port: 443
+  uuid: 53bbdad4-2f4e-45db-8df4-fa491a6a7227
+  tls: true
+  sni: freeceshi6.frii.site
+  network: ws
+  ws-opts:
+    path: /proxyip=ProxyIP.JP.CMLiussss.net
+    headers:
+      Host: freeceshi6.frii.site
+  client-fingerprint: unsafe
+- name: ⚠️ 🇰🇷KR_38|509KB/s|S001-260618
+  type: socks5
+  server: 59.11.209.162
+  port: 1080
+  password: Og==
+- name: ⚠️ 🇹🇼TW_38|577KB/s|M003-260806
+  type: vless
+  server: 83.147.14.62
+  port: 8443
+  uuid: bf14dc50-e9f2-49fd-8642-620446edeafb
+  tls: true
+  sni: v3-duz.pages.dev
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: v3-duz.pages.dev
+  client-fingerprint: firefox
+- name: ⚠️ 🇫🇷FR_55|256KB/s|M003-260806
+  type: vless
+  server: suh.cryptofront.uk
+  port: 80
+  uuid: c762af05-2e92-4133-bc30-8cf45dd40a28
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: suh.cryptofront.uk
+- name: ⚠️ ❓Other_15|169KB/s|R002-260618
+  type: socks5
+  server: 121.169.46.116
+  port: 1090
+  password: VkRKamJFMHdVV3hOTUZFMk9nOlZESmpiRTB3VVd4Tk1GRTJPZw==
+- name: ⚠️ 🇩🇪 德国 | DEU 16
+  server: sienna.merlano.monster
   port: 443
   type: vless
-  uuid: 89f361ea-a370-4cbe-b2b3-d3e9c0b7c4c1
+  uuid: 749b1c56-e658-4bf5-94bd-5c3286a4aed1
   tls: true
+  alpn:
+  - http/1.1
+  servername: sienna.merlano.monster
+  client-fingerprint: firefox
+  network: ws
+  ws-opts:
+    path: /api/de4/stream
+    headers:
+      Host: sienna.merlano.monster
+  udp: true
+- name: ⚠️ 🇹🇭 泰国 | THA
+  server: 130.94.25.12
+  port: 443
+  type: vless
+  uuid: ed94398f-893f-40c6-b14c-bf02b5f6be16
+  tls: true
+  packet-encoding: xudp
   reality-opts:
-    public-key: UGeXXP0IS2_P7AWPDbbk_w7BzZLoPPrk3ha7OgI_0D4
-  servername: www.vodafone.ro
+    public-key: UT9tFQOdy54SeW_tg-XQN3QkGYoWUpO_88XFXijkrXc
+    short-id: '2da72ce6'
+  servername: navi.bankrate.com
+  client-fingerprint: chrome
+  network: tcp
+- name: ⚠️ ❓Other_26|266KB/s|A001-260618
+  type: socks5
+  server: 107.174.30.93
+  port: 1080
+  password: Og==
+- name: ⚠️ 🇩🇪 德国 | DEU 5
+  server: pigment.merlano.monster
+  port: 443
+  type: vless
+  uuid: 749b1c56-e658-4bf5-94bd-5c3286a4aed1
+  tls: true
+  alpn:
+  - h2
+  - http/1.1
+  servername: fieldmark.merlano.monster
   client-fingerprint: firefox
   network: xhttp
   xhttp-opts:
-    path: /
-    host: www.vodafone.ro
+    path: /api/de2/sync
+    host: pigment.merlano.monster
     mode: auto
-    x-padding-bytes: 100-1000
   udp: true
-- name: ⚠️ 🇩🇪DE_95|433KB/s|S001-260618
-  type: socks5
-  server: 57.128.249.250
-  port: 9052
-  password: Og==
+- name: ⚠️ 🇦🇹AT_5|1.0MB/s|M003-260806
+  type: vless
+  server: 45.151.183.22
+  port: 443
+  uuid: 50414e45-4c5f-5a45-5553-eefd05ea62b0
+  tls: true
+  sni: etzgote4ubxs.ulzzygequ8es.workers.dev
+  network: ws
+  ws-opts:
+    path: /stream/PANEL_ZEUS/eefd05ea62b0
+    headers:
+      Host: etzgote4ubxs.ulzzygequ8es.workers.dev
+  client-fingerprint: unsafe
+- name: ⚠️ 🇹🇭TH_24|665KB/s|S004-260618
+  type: vless
+  server: 108.138.26.63
+  port: 80
+  uuid: 05f53797-bd04-4006-8a78-41c071e67837
+  network: ws
+  ws-opts:
+    path: /tikvpn2/
+    headers:
+      Host: d27g7kjkk3cw22.cloudfront.net
+- name: ⚠️ 🇮🇳IN_16|562KB/s|M003-260806
+  type: vless
+  server: 147.93.171.8
+  port: 8443
+  uuid: 591e7de6-f2dd-4ff9-ae21-8e00d5affa2a
+  tls: true
+  sni: 147-93-171-8.sslip.io
+  network: ws
+  ws-opts:
+    path: /vpn-live
+    headers:
+      Host: 147-93-171-8.sslip.io
+  client-fingerprint: firefox
+- name: ⚠️ 🇩🇪 德国 | DEU 3
+  server: bookend.filnex.baby
+  port: 443
+  type: vless
+  uuid: 749b1c56-e658-4bf5-94bd-5c3286a4aed1
+  tls: true
+  alpn:
+  - http/1.1
+  servername: ferncrest.gerqix.online
+  client-fingerprint: firefox
+  network: ws
+  ws-opts:
+    path: /api/de1/stream
+    headers:
+      Host: bookend.filnex.baby
+  udp: true
+- name: ⚠️ 🇩🇪 德国 | DEU 15
+  server: ns2.irts.lol
+  port: 443
+  type: vless
+  uuid: ff1906a5-a446-44e4-8e72-4e2d61775fa0
+  tls: true
+  servername: ns2.irts.lol
+  client-fingerprint: chrome
+  network: tcp
+  udp: true
+- name: ⚠️ 🇫🇮FI_20|1.6MB/s|B007-260618
+  type: vless
+  server: ifi1.modemjibi.com
+  port: 993
+  uuid: 17ead557-8407-42ae-b9a1-f11a869f99c6
+  tls: true
+  sni: ifi1.modemjibi.com.
+  network: ws
+  ws-opts:
+    path: /
+  client-fingerprint: chrome
+- name: ⚠️ 🇫🇷FR_142|466KB/s|M003-260806
+  type: vless
+  server: 157.245.182.9
+  port: 2053
+  uuid: 50414e45-4c5f-5a45-5553-3a16f3365f2c
+  tls: true
+  sni: exzomne9uess.ssegfsgvfetgsvbherbsderhsbehwh.workers.dev
+  network: ws
+  ws-opts:
+    path: /stream/PANEL_ZEUS/3a16f3365f2c
+    headers:
+      Host: exzomne9uess.ssegfsgvfetgsvbherbsderhsbehwh.workers.dev
+  client-fingerprint: unsafe
+- name: ⚠️ 🇸🇪SE_13|697KB/s|S004-260618
+  type: vless
+  server: ws.dhafhdtjdti.site
+  port: 2053
+  uuid: 9f749472-c636-4c5a-af51-7f8feefaac81
+  tls: true
+  sni: ws.dhafhdtjdti.site
+  network: ws
+  ws-opts:
+    path: /
+  client-fingerprint: chrome
+- name: ⚠️ 🇮🇹IT_24|4.6MB/s|M003-260806
+  type: ss
+  server: leviko-it8672.shopingggg.ir
+  port: 8388
+  cipher: aes-256-gcm
+  password: itzvpn@321
 - name: ⚠️ 🇪🇸 西班牙 | ESP 2
   server: api.ferrin.uk
   port: 443
@@ -1165,122 +1711,181 @@ proxies:
   alpn:
   - h2
   servername: 7d1a74fd.ferrin.uk
-  client-fingerprint: safari
+  client-fingerprint: chrome
   network: xhttp
   xhttp-opts:
     path: /es
     host: api.ferrin.uk
     mode: stream-one
   udp: true
-- name: ⚠️ 🇫🇷FR_142|1.6MB/s|B007-260618
-  type: vless
-  server: 88.151.197.87
-  port: 2025
-  uuid: 1697852e-cd5c-472d-b377-0def0f301d98
-  network: ws
-  ws-opts:
-    path: /
-- name: ⚠️ 🇰🇿KZ_4|1002KB/s
+- name: ⚠️ 🇩🇪 德国 | DEU 14
+  server: 135.126.21.106
+  port: 443
   type: hysteria2
-  server: 194.87.224.137
-  port: 15443
-  password: lvu_3390f238bef4e3058ac47c87473755cf_07cd5acf7265adf5c1210040ca46facf:np2.1.HJjJucZ0-OZZUq5Njkl48v1gYx7ol9rXjxYXZUxrQdM
-  tls: true
-  sni: n9.neproxy.net
+  password: 6ac6d17d-040c-4fab-940e-8f5d72c3fed6
+  auth: 6ac6d17d-040c-4fab-940e-8f5d72c3fed6
+  sni: de1-balance.rezproffx.ru
+  skip-cert-verify: true
   up: 100 Mbps
   down: 200 Mbps
-- name: ⚠️ 🇩🇪DE_83|870KB/s|M002-260618
+- name: ⚠️ 🇵🇱PL_3|1.1MB/s|M003-260806
   type: vless
-  server: eu02.123450908.xyz
-  port: 2052
-  uuid: 5744e593-1cc8-48fa-b8ca-57cd494fe35b
-  sni: eu02.123450908.xyz
-  network: ws
-  ws-opts:
-    path: /rain1226
-    headers:
-      Host: eu02.123450908.xyz
-- name: ⚠️ 🇳🇱NL_264|2.2MB/s|M003-260806
+  server: pl.galacticworld.online
+  port: 443
+  uuid: ecc0e60a-f2cc-4266-8353-b228df89730a
+  tls: true
+  sni: pl.galacticworld.online
+  flow: xtls-rprx-vision
+  client-fingerprint: qq
+  reality-opts:
+    public-key: GBO_paFyK9FihgPMH8r_vHa4IKMkSGfvAQ2fhPK_1H4
+- name: ⚠️ 🇳🇱NL_232|1.8MB/s|M003-260806
   type: vless
   server: 171.22.183.167
   port: 443
   uuid: 04920673-035c-410d-94e4-5b1469d3fb6f
   tls: true
-  sni: 171.22.183.167
   flow: xtls-rprx-vision
   client-fingerprint: chrome
-- name: ⚠️ 🇱🇻LV_15|1.1MB/s|M003-260806
+- name: ⚠️ 🇩🇪DE_114|565KB/s|S004-260618
   type: vless
-  server: 62.60.148.146
-  port: 443
-  uuid: 81c91c05-179f-4b87-95ca-3306677fb310
+  server: 104.27.97.42
+  port: 8443
+  uuid: 3692de53-42e6-4aed-a522-40ec355dcd2f
   tls: true
-  sni: g-it-2.r3vgawew123fg.pics
+  sni: free.sahanwickramasinghe.com
   network: ws
   ws-opts:
     path: /
     headers:
-      Host: g-it-2.r3vgawew123fg.pics
-  client-fingerprint: firefox
-- name: ⚠️ 🇻🇳 越南 (Vietnam) 621 - xiaohe
-  server: 103.163.24.22
-  port: 56026
-  udp: true
-  type: vless
-  uuid: a1f0cbb8-c74a-4c27-b881-7b14d96aece1
-  tls: true
-  reality-opts:
-    public-key: gjOKbmRb5cGDPbdz3x8xkBFL43pn3xqL-I6sALHO7ls
-    short-id: '99676967e6867063'
-  servername: www.cloudflare.com
-  client-fingerprint: firefox
-- name: ⚠️ 🇨🇦 加拿大 (Canada) 631 - xiaohe
-  server: 510.150333.xyz
-  port: 21002
-  udp: true
-  type: vless
-  uuid: 67952583-8572-42e1-943d-0602794f885b
-  tls: true
-  reality-opts:
-    public-key: IRaSB0ImgMO7fsrIbh9i3Pz-bgo5F1jKeC51Fpfs9AA
-    short-id: 'd9a6b52e98121db2'
-  servername: www.cloudflare.com
+      Host: free.sahanwickramasinghe.com
   client-fingerprint: chrome
-- name: ⚠️ 🇨🇦 加拿大 (Canada) 630 - xiaohe
-  server: 510.150333.xyz
-  port: 21004
-  udp: true
-  type: vless
-  uuid: 67952583-8572-42e1-943d-0602794f885b
-  tls: true
-  reality-opts:
-    public-key: IRaSB0ImgMO7fsrIbh9i3Pz-bgo5F1jKeC51Fpfs9AA
-    short-id: '4e0418d648f86141'
-  servername: www.cloudflare.com
-  client-fingerprint: chrome
-- name: ⚠️ 🇨🇿 捷克 (Czech) 435 - xiaohe
-  server: 153.52.69.249
+- name: ⚠️ 🇩🇪 德国 | DEU 10
+  server: woodgrain.filnex.baby
   port: 443
-  udp: true
   type: vless
-  uuid: 7ad63b26-bf70-4872-8fab-ebaf73a1e19d
+  uuid: 749b1c56-e658-4bf5-94bd-5c3286a4aed1
+  tls: true
+  alpn:
+  - http/1.1
+  servername: larchbank.elvano.website
+  client-fingerprint: firefox
+  network: ws
+  ws-opts:
+    path: /api/de2/stream
+    headers:
+      Host: woodgrain.filnex.baby
+  udp: true
+- name: ⚠️ 🇳🇱NL_169|1.7MB/s|M003-260806
+  type: vless
+  server: fr-free.fastestrelay.com
+  port: 443
+  uuid: 364D2D52-E61E-4E52-80EC-2BC6BDF15349
+  tls: true
+  sni: fr-free.fastestrelay.com
+  network: ws
+  ws-opts:
+    path: /700gvl
+    headers:
+      Host: fr-free.fastestrelay.com
+  client-fingerprint: chrome
+- name: ⚠️ 🇳🇱NL_159|167KB/s|M003-260806
+  type: vless
+  server: 8a2e72t.nl11.h1clayd.click
+  port: 443
+  uuid: 4201786b-d99b-4147-a5f0-20d47acddb81
+  tls: true
+  sni: 8a2e72t.nl11.h1clayd.click
   flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: WVfpQqoeOrTtCq052_IOxvMv7RCWfLlAOxEfsH1aa2U
-    short-id: 'd5492c7a39515c65'
-  servername: cache-78.topp-con.xyz
   client-fingerprint: chrome
-- name: ⚠️ 🇩🇪DE_112|3.4MB/s|M003-260806
-  type: hysteria2
-  server: de2.substituteme.space
+  reality-opts:
+    public-key: VZS639V1i-35g7VXb9EoTYL-Srm7858sxcvFAunncmA
+    short-id: '8d0d0679f42ffd98'
+- name: ⚠️ 🇦🇪AE_1|295KB/s|T001-260618
+  type: vless
+  server: uae.unixzone.us
+  port: 22573
+  uuid: 39947382-3212-41c9-bc3a-589574ac8b23
+  sni: uae.unixzone.us
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: uae.unixzone.us
+- name: ⚠️ 🇳🇱NL_156|340KB/s|M003-260806
+  type: vless
+  server: 5d0319t.nl7.h1clayd.click
   port: 443
-  password: PEisy6m-98HcX1TWZt0yXiCS7jRZG4IzKQTXo6k1qb4
+  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
   tls: true
-  sni: de2.substituteme.space
-  up: 100 Mbps
-  down: 200 Mbps
-- name: ⚠️ 🇳🇱NL_268|440KB/s|M003-260806
+  sni: 5d0319t.nl7.h1clayd.click
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: l-GzBDuNuhnjxoRlZqKvT7jAt_sbVAxhGFsAttO5kXs
+    short-id: '361d0dd59c70516f'
+- name: ⚠️ 🇰🇷KR_35|441KB/s|A004-260618
+  type: ss
+  server: 218.237.185.234
+  port: 4652
+  cipher: aes-256-cfb
+  password: qwerREWQ@@
+- name: ⚠️ 🇩🇪 德国 (Germany) 507 - xiaohe
+  server: 89.167.2.185
+  port: 993
+  udp: true
+  type: vless
+  uuid: 17ead557-8407-42ae-b9a1-f11a869f99c6
+  tls: true
+  servername: ifi1.modemjibi.com.
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /
+- name: ⚠️ 🇩🇪DE_78|294KB/s|M003-260806
+  type: vless
+  server: 4935e4t.de25.h1clayd.click
+  port: 443
+  uuid: 4201786b-d99b-4147-a5f0-20d47acddb81
+  tls: true
+  sni: 4935e4t.de25.h1clayd.click
+  flow: xtls-rprx-vision
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: MzgB17ZFbKqs8pbC3EscTzHid_ENc-k_Cp6nXl-2knw
+    short-id: '6976d670818644cc'
+- name: ⚠️ 未知 VMESS-1350 | free-nodes
+  type: vmess
+  server: dog-jp.kunlun01dns.com
+  port: 21014
+  uuid: 9464ca40-dd75-3742-a628-d931a9f413b2
+  alterId: 0
+  cipher: auto
+  udp: true
+  network: tcp
+- name: ⚠️ 🇩🇪 德国 | DEU 9
+  server: Ir.wbzo.ir
+  port: 2080
+  type: vmess
+  uuid: b7e3e8af-d1ca-45da-a95f-8b9ad77398b1
+  alterId: 0
+  cipher: auto
+  tls: false
+  skip-cert-verify: true
+  udp: true
+- name: ⚠️ 🇳🇱NL_245|352KB/s|M003-260806
+  type: vless
+  server: 6bf329t.nl22.h1clayd.shop
+  port: 443
+  uuid: e894c08a-fecc-46f5-bf03-c95d0274c79d
+  tls: true
+  sni: 6bf329t.nl22.h1clayd.shop
+  flow: xtls-rprx-vision
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: p35RUaaaItuoyNiCrLpGeStBUpEJMSiZ2AajdfhhmiM
+    short-id: '92aee92130b46fe2'
+- name: ⚠️ 🇳🇱NL_233|210KB/s|M003-260806
   type: vless
   server: 6bf329t.nl18.h1clayd.click
   port: 443
@@ -1292,329 +1897,216 @@ proxies:
   reality-opts:
     public-key: p35RUaaaItuoyNiCrLpGeStBUpEJMSiZ2AajdfhhmiM
     short-id: '92aee92130b46fe2'
-- name: ⚠️ 🇩🇪DE_109|3.2MB/s|M003-260806
-  type: hysteria2
-  server: 48.102.229.114
-  port: 443
-  password: 7ltdv0p-ThUzWHLNKwejOnmWRVfgq7gswzL34GP_7n8
-  tls: true
-  sni: der.substituteme.space
-  up: 100 Mbps
-  down: 200 Mbps
-- name: ⚠️ 🇫🇷FR_77|87KB/s|M003-260806
-  type: vless
-  server: suh.cryptofront.uk
-  port: 80
-  uuid: c762af05-2e92-4133-bc30-8cf45dd40a28
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: suh.cryptofront.uk
-- name: ⚠️ 🇵🇱 波兰 (Poland) 629 - xiaohe
-  server: devcdn.icu
-  port: 443
-  udp: true
-  type: vless
-  uuid: b432a23a-acff-425c-bf69-70480cd6ed09
-  tls: true
-  servername: devcdn.icu
-  skip-cert-verify: false
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /edge/chunk/b2265efffa29/
-    headers:
-      Host: devcdn.icu
-- name: ⚠️ 🇩🇪 德国 | DEU
-  server: mail1.besttotaldns.com
+- name: ⚠️ 🇹🇼 🇨🇳 台湾 | TWN
+  server: 166.0.198.22
   port: 443
   type: vless
-  uuid: da14e323-6af7-406f-a5c2-1eb7975ada8b
+  uuid: ed94398f-893f-40c6-b14c-bf02b5f6be16
   tls: true
-  alpn:
-  - h2
-  - http/1.1
-  flow: xtls-rprx-vision
-  servername: mail1.besttotaldns.com
+  packet-encoding: xudp
+  reality-opts:
+    public-key: UT9tFQOdy54SeW_tg-XQN3QkGYoWUpO_88XFXijkrXc
+    short-id: '2da72ce6'
+  servername: navi.bankrate.com
   client-fingerprint: chrome
   network: tcp
-  udp: true
-- name: ⚠️ 🇪🇸ES_48|133KB/s|M003-260806
-  type: vless
-  server: mcsp.67resserv67.info
-  port: 443
-  uuid: 5dd4822d-b8dc-49dd-84b6-c3ea44ef42f7
-  tls: true
-  sni: mcsp.67resserv67.info
-  flow: xtls-rprx-vision
-  client-fingerprint: firefox
-  reality-opts:
-    public-key: gM_rANbedeIHB3Y1ltLG60xS1i2TuYt0PKgAgC1TzR4
-    short-id: '29455a3a790acbd0'
-- name: ⚠️ 🇳🇱NL_281|157KB/s|M003-260806
-  type: hysteria2
-  server: 194.93.61.148
-  port: 443
-  password: 162be7b9-eb38-4f74-b836-96afc49ae452
-  tls: true
-  sni: nether.cxhub.su
-  up: 100 Mbps
-  down: 200 Mbps
-- name: ⚠️ 🇬🇧 英国 | GBR 2
-  server: 136.148.83.71
-  port: 443
-  type: vless
-  uuid: 00000000-0000-0001-0000-000000000000
-  tls: true
-  servername: wccfu-ru-79dc.my-fade.cloud
-  client-fingerprint: qq
-  network: tcp
-  udp: true
-- name: ⚠️ 🇩🇪DE_135|207KB/s|M001-260618
-  type: vmess
-  server: 94.130.237.57
-  port: 27154
-  uuid: d9d02f3e-c877-4a1f-990e-f2418777f745
-  alterId: 0
-  cipher: auto
-  tls: false
-  network: ws
-  ws-opts:
-    path: /Telegram=@AmyraxVPN
-- name: ⚠️ 🇳🇱NL_207|154KB/s|M003-260806
-  type: vless
-  server: 8a2e72t.nl11.h1clayd.click
-  port: 443
-  uuid: 4201786b-d99b-4147-a5f0-20d47acddb81
-  tls: true
-  sni: 8a2e72t.nl11.h1clayd.click
-  flow: xtls-rprx-vision
-  client-fingerprint: firefox
-  reality-opts:
-    public-key: VZS639V1i-35g7VXb9EoTYL-Srm7858sxcvFAunncmA
-    short-id: '8d0d0679f42ffd98'
-- name: ⚠️ 🇳🇱NL_216|67KB/s|M003-260806
-  type: vless
-  server: 8a2e72t.nl20.h1clayd.shop
-  port: 443
-  uuid: 4201786b-d99b-4147-a5f0-20d47acddb81
-  tls: true
-  sni: 8a2e72t.nl20.h1clayd.shop
-  flow: xtls-rprx-vision
-  client-fingerprint: firefox
-  reality-opts:
-    public-key: VZS639V1i-35g7VXb9EoTYL-Srm7858sxcvFAunncmA
-    short-id: '8d0d0679f42ffd98'
-- name: ⚠️ 🇰🇷KR_39|176KB/s|R002-260618
-  type: socks5
-  server: 121.169.46.116
-  port: 1090
-  password: T2clM0QlM0Q6
-- name: ⚠️ 🇳🇱NL_165|134KB/s|M003-260806
-  type: vless
-  server: 5d0319t.nl7.h1clayd.click
-  port: 443
-  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
-  tls: true
-  sni: 5d0319t.nl7.h1clayd.click
-  client-fingerprint: firefox
-  reality-opts:
-    public-key: l-GzBDuNuhnjxoRlZqKvT7jAt_sbVAxhGFsAttO5kXs
-    short-id: '361d0dd59c70516f'
-- name: ⚠️ 🇮🇳IN_10|447KB/s|M003-260806
-  type: vless
-  server: xray-dmr3b3hy-calm-maple-7.cloady.io
-  port: 443
-  uuid: 06a5afa1-2bbc-a5d1-1770-becd1089c636
-  tls: true
-  sni: xray-dmr3b3hy-calm-maple-7.cloady.io
-  network: ws
-  ws-opts:
-    path: /0175469f14317d82
-    headers:
-      Host: xray-dmr3b3hy-calm-maple-7.cloady.io
-  client-fingerprint: chrome
-- name: ⚠️ 🇫🇮FI_13|77KB/s|M003-260806
-  type: vless
-  server: one.alpheratzz.org
-  port: 8443
-  uuid: 0173d52e-8e1b-4681-831e-11529677b72f
-  tls: true
-  sni: api-6b04608f.adhil.uk
-  flow: xtls-rprx-vision
-  client-fingerprint: safari
-- name: ⚠️ 🇪🇸 西班牙 (Spain) 638 - xiaohe
-  server: 196.245.153.114
-  port: 443
-  udp: true
-  type: vless
-  uuid: 4201786b-d99b-4147-a5f0-20d47acddb81
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: ZSmetD4e9QG5CiXhniHg5HJB68L4kwbgAkJmMHtVwEE
-    short-id: '42426c882c5fcd41'
-  servername: 7aa271t.es9.h1clayd.click
-  client-fingerprint: random
-- name: ⚠️ 🇬🇧GB_24|292KB/s|A004-260618
-  type: vless
-  server: uk1.connectsuite.org
-  port: 443
-  uuid: fda89998-7e9a-4494-857a-cd0d00661b58
-  tls: true
-  sni: uk1.connectsuite.org
-  network: ws
-  ws-opts:
-    path: /cdn-cgi/ws
-  client-fingerprint: chrome
 proxy-groups:
 - name: AUTO-FAST
   type: url-test
   proxies:
-  - ⚠️ JP日本-147
-  - ⚠️ 🇯🇵JP_3|142KB/s|M003-260806
-  - ⚠️ 🇯🇵 日本 | JPN 2
-  - ⚠️ [free18#128] 🇯🇵_日本 (19)
-  - ⚠️ 🇸🇬 新加坡 (Singapore) 565 - xiaohe
-  - ⚠️ 🇸🇬 新加坡 (Singapore) 579 - xiaohe
-  - ⚠️ 🇭🇰HK_94|670KB/s|C001-260618
-  - ⚠️ 🇺🇸US_752|1.1MB/s|S004-260618
-  - ⚠️ 🇺🇸US_761|1.4MB/s|M003-260806
-  - ⚠️ 🇺🇸US_738|1.6MB/s|M003-260806
-  - ⚠️ 🇺🇸US_735|1.9MB/s|S004-260618
-  - ⚠️ 🇺🇸 美国 (United States) 174 - xiaohe
-  - ⚠️ 🇺🇸US_745|728KB/s|M003-260806
-  - ⚠️ 🇺🇸US_605|566KB/s|M003-260806
-  - ⚠️ 🇺🇸 美国 (United States) 525 - xiaohe
-  - ⚠️ 🇺🇸 美国 (United States) 441 - xiaohe
-  - ⚠️ 🇺🇸 美国 (United States) 78
-  - ⚠️ 🇺🇸 美国 (United States) 47
-  - ⚠️ 🇺🇸 美国 (United States) 342 - aceo
-  - ⚠️ JP日本-454
-  - '⚠️ [ermaozi#060] 🇸🇬 新加坡 | SGP #1'
-  - '⚠️ [NoMoreWalls#088] 🇯🇵 日本 | JPN #1'
-  - ⚠️ 🇬🇧GB_45|4.7MB/s|M003-260806
-  - ⚠️ 🇫🇷FR_153|4.4MB/s|S004-260618
-  - ⚠️ 🇬🇧GB_46|526KB/s|M003-260806
-  - ⚠️ 🇳🇱 荷兰 | NLD
-  - ⚠️ 🇩🇪DE_122|397KB/s|M003-260806
-  - ⚠️ 🇪🇸ES_46|2.8MB/s|M003-260806
-  - ⚠️ UN-VLESS-04
-  - ⚠️ 🇪🇸ES_49|3.7MB/s|M003-260806
-  - ⚠️ [NoMoreWalls#167] 🇷🇺[www.v2nodes.com] ss-RU-1624...
-  - ⚠️ 🇳🇱NL_254|8.4MB/s|M003-260806
-  - ⚠️ 🇳🇱 荷兰 | NLD 3
-  - ⚠️ 🇳🇱NL_269|5.6MB/s|M003-260806
-  - ⚠️ 🇫🇷FR_154|3.6MB/s|M003-260806
-  - ⚠️ 🇩🇪DE_120|3.8MB/s|P002-260618
-  - ⚠️ 🇫🇷FR_155|3.7MB/s|M003-260806
-  - ⚠️ 🇵🇱PL_16|2.2MB/s|M003-260806
-  - ⚠️ 🇳🇱NL_255|2.8MB/s|M003-260806
-  - ⚠️ 🇩🇪DE_116|4.0MB/s|A003-260618
-  - '⚠️ [NoMoreWalls#032] @OutlineReleasedKey #2'
-  - ⚠️ 🇩🇪DE_113|1.2MB/s|M003-260806
-  - ⚠️ 🇩🇪DE_143|1.4MB/s|M003-260806
-  - ⚠️ 🇩🇪DE_139|927KB/s|M003-260806
-  - ⚠️ 🇩🇪DE_111|2.9MB/s|M003-260806
-  - ⚠️ 🇳🇱NL_135|3.4MB/s|A004-260618
-  - ⚠️ 🇷🇺 俄罗斯 | RUS
-  - ⚠️ [NoMoreWalls#217] 🇰🇷KR_1|4.7MB/s
-  - ⚠️ UN-VLESS-01
-  - ⚠️ 🇸🇪 瑞典 (Sweden) 436 - xiaohe
-  - ⚠️ [NoMoreWalls#273] 🇷🇺 俄罗斯 | RUS
-  - ⚠️ 🇺🇦 乌克兰 (Ukraine) 416
-  - ⚠️ 🇳🇱 荷兰 (Netherlands) 403
-  - ⚠️ [zhuhaiuk#023] DE - zhuhai.uk 02
+  - ⚠️ JP日本-378
+  - ⚠️ 🇯🇵JP_56|583KB/s|F003-260618
+  - ⚠️ JP日本-418
+  - ⚠️ 🇯🇵JP_5|396KB/s|M003-260806
+  - ⚠️ JP日本-452
+  - ⚠️ [zhuhaiuk#025] JP - zhuhai.uk 02
+  - ⚠️ 🇸🇬 新加坡 (Singapore) 549 - xiaohe
+  - ⚠️ [freeSub#055] D🔴🇸🇬hos_dokng.com_731ac5ff
+  - ⚠️ 🇺🇸US_514|1.3MB/s|M003-260806
+  - ⚠️ 🇺🇸 美国 (United States) 139 - xiaohe
+  - ⚠️ 🇺🇸 美国 (United States) 350 - xiaohe
+  - ⚠️ [ermaozi#009] 🇺🇸 机场推荐:dafei.de 美国 26_IPV4
+  - ⚠️ 🇺🇸 美国 (United States) 337 - xiaohe
+  - ⚠️ 🇺🇸 美国 (United States) 145
+  - ⚠️ us|2abc|puddincat07@Telegram
+  - ⚠️ 🇳🇱NL_251|2.8MB/s|M003-260806
+  - ⚠️ 🇫🇷FR_171|5.0MB/s|S004-260618
+  - ⚠️ 🇳🇱NL_249|3.1MB/s|M003-260806
+  - ⚠️ 🇪🇸ES_25|4.1MB/s|M003-260806
+  - ⚠️ 🇪🇸ES_21|3.8MB/s|M003-260806
+  - ⚠️ 🇷🇺RU_5|130KB/s|K001-260618
+  - ⚠️ 🇫🇷FR_172|2.0MB/s|M003-260806
+  - ⚠️ 🇫🇷FR_173|3.7MB/s|M003-260806
+  - ⚠️ 🇩🇪DE_133|3.4MB/s|M001-260618
+  - ⚠️ 🇩🇪DE_112|2.5MB/s|M003-260806
   - ⚠️ 🇬🇧 英国 | GBR
-  - ⚠️ 🇫🇮FI_20|1.9MB/s|M003-260806
-  - '⚠️ [NoMoreWalls#092] 🇱🇻 拉脱维亚 | LVA #1'
-  - ⚠️ 🇨🇦 加拿大 (Canada) 440 - aceo
-  - ⚠️ 🇨🇦 加拿大 (Canada) 105
-  - ⚠️ 🇨🇦 加拿大 (Canada) 632 - xiaohe
-  - ⚠️ [free18#016] 🇷🇺_俄罗斯 (4)
-  - '⚠️ [NoMoreWalls#104] 🏳[www.v2nodes.com] vless- #7'
-  - ⚠️ [free18#015] 🇷🇺_俄罗斯 (2)
-  - ⚠️ 🇩🇪 德国 | DEU 2
-  - ⚠️ 🇳🇱 荷兰 (Netherlands) 475
-  - ⚠️ 🇬🇧 英国 | GBR 3
-  - ⚠️ 🇵🇱PL_18|460KB/s|M003-260806
-  - '⚠️ [NoMoreWalls#202] 🇩🇪 德国 | DEU #4'
-  - ⚠️ 🇫🇷 法国 (France) 342 - xiaohe
-  - ⚠️ 🇰🇷KR_52|403KB/s|M003-260806
-  - ⚠️ 🇺🇸US_535
-  - ⚠️ [NoMoreWalls#090] 🇰🇷[www.v2nodes.com] vless-KR-1...
-  - ⚠️ JP日本-219
-  - ⚠️ JP日本-263
-  - ⚠️ [zhuhaiuk#013] CN - zhuhai.uk
-  - ⚠️ JP日本-353
-  - ⚠️ JP日本-443
-  - ⚠️ JP日本-311
-  - ⚠️ JP日本-395
-  - ⚠️ JP日本-437
-  - ⚠️ JP日本-560
-  - ⚠️ JP日本-866
-  - ⚠️ JP日本-922
-  - ⚠️ 🇸🇬SG_81|1.0MB/s|M003-260806
-  - ⚠️ 🇸🇬SG_1|1009KB/s|A004-260618
-  - ⚠️ 🇸🇬SG_76|614KB/s|A004-260618
-  - ⚠️ JP日本-464
-  - ⚠️ 🇸🇬SG_84|277KB/s|M003-260806
-  - ⚠️ JP日本-584
-  - ⚠️ JP日本-480
-  - ⚠️ JP日本-684
-  - ⚠️ JP日本-441
-  - ⚠️ 🇯🇵JP_28|694KB/s|F003-260618
-  - ⚠️ JP日本-316
-  - ⚠️ 香港 43
-  - ⚠️ 🇭🇰 中国香港 (Hong Kong) 686 - xiaohe
-  - ⚠️ 🇰🇷KR_53|377KB/s|M003-260806
-  - ⚠️ [Eternity#093] 🇬🇧GB-141.98.101.179-0217 | 0.044MB
-  - ⚠️ 🇺🇸 美国 (United States) 165 - xiaohe
-  - ⚠️ 🇺🇸 美国 (United States) 149 - xiaohe
-  - ⚠️ 🇺🇸US_756|1.4MB/s
-  - ⚠️ 🇺🇸 美国 | USA 6
-  - ⚠️ 🇺🇸US_577|1.3MB/s|S001-260618
-  - ⚠️ 🇺🇸 美国 | USA 5
-  - ⚠️ 🇺🇸US_512
-  - ⚠️ 🇺🇸 美国 | USA 2
-  - ⚠️ 未知 VLESS-644 | free-nodes
-  - ⚠️ hysteria2-1853501557
-  - ⚠️ 🇩🇪DE_128|4.4MB/s|M003-260806
-  - ⚠️ 🇩🇪DE_100|1.2MB/s|M003-260806
-  - ⚠️ 🇫🇷FR_157|1.1MB/s|M003-260806
-  - ⚠️ 🇱🇮 LI_03
-  - ⚠️ 🇰🇷 韩国 | KOR 3
-  - ⚠️ 🇷🇴 罗马尼亚 | ROU
-  - ⚠️ 🇩🇪DE_95|433KB/s|S001-260618
-  - ⚠️ 🇪🇸 西班牙 | ESP 2
-  - ⚠️ 🇫🇷FR_142|1.6MB/s|B007-260618
-  - ⚠️ 🇰🇿KZ_4|1002KB/s
-  - ⚠️ 🇩🇪DE_83|870KB/s|M002-260618
-  - ⚠️ 🇳🇱NL_264|2.2MB/s|M003-260806
-  - ⚠️ 🇱🇻LV_15|1.1MB/s|M003-260806
-  - ⚠️ 🇻🇳 越南 (Vietnam) 621 - xiaohe
-  - ⚠️ 🇨🇦 加拿大 (Canada) 631 - xiaohe
-  - ⚠️ 🇨🇦 加拿大 (Canada) 630 - xiaohe
-  - ⚠️ 🇨🇿 捷克 (Czech) 435 - xiaohe
-  - ⚠️ 🇩🇪DE_112|3.4MB/s|M003-260806
-  - ⚠️ 🇳🇱NL_268|440KB/s|M003-260806
-  - ⚠️ 🇩🇪DE_109|3.2MB/s|M003-260806
-  - ⚠️ 🇫🇷FR_77|87KB/s|M003-260806
-  - ⚠️ 🇵🇱 波兰 (Poland) 629 - xiaohe
+  - ⚠️ 🇩🇪DE_125|3.0MB/s|P002-260618
+  - ⚠️ 🇩🇪DE_118|3.5MB/s|M003-260806
+  - ⚠️ 🇩🇪DE_123|2.6MB/s|A003-260618
+  - ⚠️ 🇩🇪 德国 | DEU 4
   - ⚠️ 🇩🇪 德国 | DEU
-  - ⚠️ 🇪🇸ES_48|133KB/s|M003-260806
-  - ⚠️ 🇳🇱NL_281|157KB/s|M003-260806
+  - ⚠️ 🇩🇪DE_97|1.2MB/s|M003-260806
+  - ⚠️ 🇩🇪DE_139|3.0MB/s|M003-260806
+  - ⚠️ 🇩🇪DE_135|3.2MB/s|M003-260806
+  - ⚠️ 🇩🇪DE_49|801KB/s|M003-260806
+  - ⚠️ 🇩🇪DE_100|1.2MB/s|A001-260618
+  - ⚠️ 🇨🇭CH_25|2.5MB/s|M003-260806
+  - ⚠️ 🇩🇪DE_120|3.4MB/s|M003-260806
+  - ⚠️ [AutoMerge#060] 🇷🇺 俄罗斯 | RUS 3
+  - ⚠️ 🇵🇱PL_25|2.4MB/s|M003-260806
+  - ⚠️ 🇵🇱PL_27|739KB/s|M003-260806
+  - ⚠️ 🇵🇱PL_26|3.1MB/s|M003-260806
+  - ⚠️ 🇫🇮FI_29|1.4MB/s|M003-260806
+  - ⚠️ 🇵🇱PL_24|1.2MB/s|M003-260806
+  - ⚠️ 🇸🇦SA_1|993KB/s|M002-260618
+  - ⚠️ 🇩🇪 德国 (Germany) 581 - xiaohe
+  - ⚠️ [NoMoreWalls#096] 🇰🇷[www.v2nodes.com] vless-KR-1...
+  - ⚠️ [free18#141] 🇳🇱_荷兰 (21)
+  - '⚠️ [NoMoreWalls#031] @OutlineReleasedKey #4'
+  - ⚠️ 🇩🇪 德国 | DEU 11
+  - ⚠️ 🇨🇦 加拿大 (Canada) 379 - aceo
+  - ⚠️ 🇨🇦 加拿大 (Canada) 592 - xiaohe
+  - ⚠️ 🇨🇦 加拿大 (Canada) 612 - xiaohe
+  - ⚠️ [zhuhaiuk#029] VN - zhuhai.uk 02
+  - ⚠️ [zhuhaiuk#028] VN - zhuhai.uk
+  - ⚠️ 🇨🇦 加拿大 (Canada) 605 - xiaohe
+  - ⚠️ [freeSub#037] A🟢🇹🇭res[💬🐙🔍]_dokng.com_441fecdf
+  - ⚠️ 🇩🇪DE_140|231KB/s|M003-260806
+  - ⚠️ 🇩🇪 德国 | DEU 13
+  - ⚠️ 🇫🇮FI_23|627KB/s|M003-260806
+  - ⚠️ [zhuhaiuk#009] NL - zhuhai.uk 04
+  - ⚠️ 🇦🇺 澳大利亚 (Australia) 598 - xiaohe
+  - ⚠️ [free18#135] 🇩🇪_德国 (29)
+  - ⚠️ [free18#165] 🇯🇵_日本 (8)
+  - ⚠️ 🇫🇮FI_30|688KB/s|M003-260806
+  - ⚠️ 🇬🇧GB_25|1.4MB/s|A004-260618
+  - ⚠️ 🇨🇭CH_27|765KB/s|M003-260806
+  - ⚠️ JP日本-236
+  - ⚠️ 🇳🇱 荷兰 | NLD 2
+  - ⚠️ JP日本-333
+  - ⚠️ 🇳🇱NL_243|410KB/s|M003-260806
+  - ⚠️ JP日本-314
+  - ⚠️ [AutoMerge#036] 🇪🇪EE_2|2.2MB/s
+  - ⚠️ JP日本-342
+  - ⚠️ JP日本-198
+  - ⚠️ [ermaozi#001] 🇺🇸_US_美国_IPV4
+  - ⚠️ JP日本-230
+  - ⚠️ JP日本-350
+  - ⚠️ JP日本-248
+  - ⚠️ JP日本-129
+  - ⚠️ JP日本-362
+  - ⚠️ JP日本-140
+  - ⚠️ JP日本-330
+  - ⚠️ JP日本-496
+  - ⚠️ JP日本-270
+  - ⚠️ JP日本-304
+  - ⚠️ JP日本-453
+  - ⚠️ [freeSub#045] A🟢🇮🇳res[🤖💬📺🎵]_dokng.com_60704389
+  - ⚠️ JP日本-93
+  - ⚠️ JP日本-194
+  - ⚠️ 🇭🇰 香港 | HKG 4
+  - ⚠️ 🇯🇵 日本 | JPN
+  - ⚠️ JP日本-242
+  - ⚠️ JP日本-484
+  - ⚠️ JP日本-207
+  - ⚠️ 🇯🇵 日本 (Japan) 29
+  - ⚠️ JP日本-420
+  - ⚠️ JP日本-294
+  - ⚠️ 🇸🇬SG_99|952KB/s|M003-260806
+  - ⚠️ JP日本-457
+  - ⚠️ JP日本-483
+  - ⚠️ 🇸🇬 新加坡 (Singapore) 541 - xiaohe
+  - ⚠️ 🇸🇬 新加坡 (Singapore) 538 - xiaohe
+  - ⚠️ 🇸🇬SG_3|1020KB/s|M002-260618
+  - ⚠️ JP日本-366
+  - ⚠️ 🇯🇵 日本 | JPN 3
+  - ⚠️ 🇯🇵 日本 | JPN 2
+  - ⚠️ 🇸🇬SG_95|568KB/s|A004-260618
+  - ⚠️ JP日本-407
+  - ⚠️ JP日本-217
+  - ⚠️ JP日本-422
+  - ⚠️ JP日本-141
+  - ⚠️ 🇯🇵JP_59|245KB/s|A001-260618
+  - ⚠️ 🇸🇬SG_100|212KB/s|M003-260806
+  - ⚠️ 🇭🇰HK_79|156KB/s|C001-260618
+  - ⚠️ 🇸🇬SG_76|501KB/s|M003-260806
+  - ⚠️ JP日本-303
+  - ⚠️ JP日本-466
+  - ⚠️ 🇯🇵JP_60|574KB/s|B006-260618
+  - ⚠️ JP日本-460
+  - ⚠️ JP日本-227
+  - ⚠️ 🇯🇵JP_54|75KB/s|F003-260618
+  - ⚠️ 🇯🇵JP_43|94KB/s|M003-260806
+  - ⚠️ JP日本-396
+  - ⚠️ 🇯🇵JP_48|104KB/s|M003-260806
+  - ⚠️ 🇯🇵JP_44|78KB/s|B007-260618
+  - ⚠️ [free18#159] 🇰🇷_韩国 (4)
+  - ⚠️ 🇰🇷 韩国 (South Korea) 647 - xiaohe
+  - ⚠️ 🇺🇸US_413|608KB/s|M003-260806
+  - ⚠️ 🇺🇸US_437|136KB/s|K001-260618
+  - ⚠️ 🇺🇸 美国 | USA 5
+  - ⚠️ 🇺🇸 美国 | USA 3
+  - ⚠️ hysteria2-1853501557
+  - ⚠️ trojan-1924748552
+  - ⚠️ xx|0291|puddincat07@Telegram
+  - ⚠️ 🇳🇱NL_101|3.3MB/s|A004-260618
+  - ⚠️ 🇰🇷KR_43|566KB/s|M003-260806
+  - ⚠️ 🇳🇱 荷兰 | NLD 5
+  - ⚠️ 🇩🇪DE_73|1.1MB/s|M003-260806
+  - ⚠️ 🇩🇪DE_83|486KB/s|B007-260618
+  - ⚠️ 🇳🇱 荷兰 (Netherlands) 375 - xiaohe
+  - ⚠️ 🇫🇷FR_161|156KB/s|M003-260806
+  - ⚠️ 🇩🇪DE_101|1.1MB/s|M003-260806
+  - ⚠️ 🇳🇱NL_234|4.6MB/s|M003-260806
+  - ⚠️ 🇳🇱NL_246|582KB/s|M003-260806
+  - ⚠️ 🇩🇪DE_74|589KB/s|B007-260618
+  - ⚠️ 🇩🇪 德国 | DEU 6
+  - ⚠️ 🇩🇪 德国 | DEU 2
+  - ⚠️ 🇬🇧GB_30|1.5MB/s|K001-260618
+  - ⚠️ 🇨🇭CH_26|322KB/s|M003-260806
   - ⚠️ 🇬🇧 英国 | GBR 2
-  - ⚠️ 🇩🇪DE_135|207KB/s|M001-260618
-  - ⚠️ 🇳🇱NL_207|154KB/s|M003-260806
-  - ⚠️ 🇳🇱NL_216|67KB/s|M003-260806
-  - ⚠️ 🇰🇷KR_39|176KB/s|R002-260618
-  - ⚠️ 🇳🇱NL_165|134KB/s|M003-260806
-  - ⚠️ 🇮🇳IN_10|447KB/s|M003-260806
-  - ⚠️ 🇫🇮FI_13|77KB/s|M003-260806
-  - ⚠️ 🇪🇸 西班牙 (Spain) 638 - xiaohe
-  - ⚠️ 🇬🇧GB_24|292KB/s|A004-260618
+  - ⚠️ 🇩🇪 德国 | DEU 12
+  - ⚠️ 🇷🇺 俄罗斯 | RUS 2
+  - ⚠️ 🇩🇪DE_54|3.0MB/s|B007-260618
+  - ⚠️ 🇩🇪 德国 | DEU 7
+  - ⚠️ 🇮🇩 印尼 | IDN
+  - ⚠️ 🇰🇷KR_36|211KB/s|R002-260618
+  - ⚠️ 🇫🇷FR_62|705KB/s|M003-260806
+  - ⚠️ 🇰🇷KR_38|509KB/s|S001-260618
+  - ⚠️ 🇹🇼TW_38|577KB/s|M003-260806
+  - ⚠️ 🇫🇷FR_55|256KB/s|M003-260806
+  - ⚠️ ❓Other_15|169KB/s|R002-260618
+  - ⚠️ 🇩🇪 德国 | DEU 16
+  - ⚠️ 🇹🇭 泰国 | THA
+  - ⚠️ ❓Other_26|266KB/s|A001-260618
+  - ⚠️ 🇩🇪 德国 | DEU 5
+  - ⚠️ 🇦🇹AT_5|1.0MB/s|M003-260806
+  - ⚠️ 🇹🇭TH_24|665KB/s|S004-260618
+  - ⚠️ 🇮🇳IN_16|562KB/s|M003-260806
+  - ⚠️ 🇩🇪 德国 | DEU 3
+  - ⚠️ 🇩🇪 德国 | DEU 15
+  - ⚠️ 🇫🇮FI_20|1.6MB/s|B007-260618
+  - ⚠️ 🇫🇷FR_142|466KB/s|M003-260806
+  - ⚠️ 🇸🇪SE_13|697KB/s|S004-260618
+  - ⚠️ 🇮🇹IT_24|4.6MB/s|M003-260806
+  - ⚠️ 🇪🇸 西班牙 | ESP 2
+  - ⚠️ 🇩🇪 德国 | DEU 14
+  - ⚠️ 🇵🇱PL_3|1.1MB/s|M003-260806
+  - ⚠️ 🇳🇱NL_232|1.8MB/s|M003-260806
+  - ⚠️ 🇩🇪DE_114|565KB/s|S004-260618
+  - ⚠️ 🇩🇪 德国 | DEU 10
+  - ⚠️ 🇳🇱NL_169|1.7MB/s|M003-260806
+  - ⚠️ 🇳🇱NL_159|167KB/s|M003-260806
+  - ⚠️ 🇦🇪AE_1|295KB/s|T001-260618
+  - ⚠️ 🇳🇱NL_156|340KB/s|M003-260806
+  - ⚠️ 🇰🇷KR_35|441KB/s|A004-260618
+  - ⚠️ 🇩🇪 德国 (Germany) 507 - xiaohe
+  - ⚠️ 🇩🇪DE_78|294KB/s|M003-260806
+  - ⚠️ 未知 VMESS-1350 | free-nodes
+  - ⚠️ 🇩🇪 德国 | DEU 9
+  - ⚠️ 🇳🇱NL_245|352KB/s|M003-260806
+  - ⚠️ 🇳🇱NL_233|210KB/s|M003-260806
+  - ⚠️ 🇹🇼 🇨🇳 台湾 | TWN
   url: http://cp.cloudflare.com/generate_204
   interval: 120
   tolerance: 50
@@ -1624,7 +2116,7 @@ proxy-groups:
 - name: VERIFIED
   type: url-test
   proxies:
-  - ⚠️ JP日本-147
+  - ⚠️ JP日本-378
   url: http://cp.cloudflare.com/generate_204
   interval: 120
   tolerance: 50
@@ -1634,149 +2126,199 @@ proxy-groups:
 - name: UNVERIFIED
   type: url-test
   proxies:
-  - ⚠️ JP日本-147
-  - ⚠️ 🇯🇵JP_3|142KB/s|M003-260806
-  - ⚠️ 🇯🇵 日本 | JPN 2
-  - ⚠️ [free18#128] 🇯🇵_日本 (19)
-  - ⚠️ 🇸🇬 新加坡 (Singapore) 565 - xiaohe
-  - ⚠️ 🇸🇬 新加坡 (Singapore) 579 - xiaohe
-  - ⚠️ 🇭🇰HK_94|670KB/s|C001-260618
-  - ⚠️ 🇺🇸US_752|1.1MB/s|S004-260618
-  - ⚠️ 🇺🇸US_761|1.4MB/s|M003-260806
-  - ⚠️ 🇺🇸US_738|1.6MB/s|M003-260806
-  - ⚠️ 🇺🇸US_735|1.9MB/s|S004-260618
-  - ⚠️ 🇺🇸 美国 (United States) 174 - xiaohe
-  - ⚠️ 🇺🇸US_745|728KB/s|M003-260806
-  - ⚠️ 🇺🇸US_605|566KB/s|M003-260806
-  - ⚠️ 🇺🇸 美国 (United States) 525 - xiaohe
-  - ⚠️ 🇺🇸 美国 (United States) 441 - xiaohe
-  - ⚠️ 🇺🇸 美国 (United States) 78
-  - ⚠️ 🇺🇸 美国 (United States) 47
-  - ⚠️ 🇺🇸 美国 (United States) 342 - aceo
-  - ⚠️ JP日本-454
-  - '⚠️ [ermaozi#060] 🇸🇬 新加坡 | SGP #1'
-  - '⚠️ [NoMoreWalls#088] 🇯🇵 日本 | JPN #1'
-  - ⚠️ 🇬🇧GB_45|4.7MB/s|M003-260806
-  - ⚠️ 🇫🇷FR_153|4.4MB/s|S004-260618
-  - ⚠️ 🇬🇧GB_46|526KB/s|M003-260806
-  - ⚠️ 🇳🇱 荷兰 | NLD
-  - ⚠️ 🇩🇪DE_122|397KB/s|M003-260806
-  - ⚠️ 🇪🇸ES_46|2.8MB/s|M003-260806
-  - ⚠️ UN-VLESS-04
-  - ⚠️ 🇪🇸ES_49|3.7MB/s|M003-260806
-  - ⚠️ [NoMoreWalls#167] 🇷🇺[www.v2nodes.com] ss-RU-1624...
-  - ⚠️ 🇳🇱NL_254|8.4MB/s|M003-260806
-  - ⚠️ 🇳🇱 荷兰 | NLD 3
-  - ⚠️ 🇳🇱NL_269|5.6MB/s|M003-260806
-  - ⚠️ 🇫🇷FR_154|3.6MB/s|M003-260806
-  - ⚠️ 🇩🇪DE_120|3.8MB/s|P002-260618
-  - ⚠️ 🇫🇷FR_155|3.7MB/s|M003-260806
-  - ⚠️ 🇵🇱PL_16|2.2MB/s|M003-260806
-  - ⚠️ 🇳🇱NL_255|2.8MB/s|M003-260806
-  - ⚠️ 🇩🇪DE_116|4.0MB/s|A003-260618
-  - '⚠️ [NoMoreWalls#032] @OutlineReleasedKey #2'
-  - ⚠️ 🇩🇪DE_113|1.2MB/s|M003-260806
-  - ⚠️ 🇩🇪DE_143|1.4MB/s|M003-260806
-  - ⚠️ 🇩🇪DE_139|927KB/s|M003-260806
-  - ⚠️ 🇩🇪DE_111|2.9MB/s|M003-260806
-  - ⚠️ 🇳🇱NL_135|3.4MB/s|A004-260618
-  - ⚠️ 🇷🇺 俄罗斯 | RUS
-  - ⚠️ [NoMoreWalls#217] 🇰🇷KR_1|4.7MB/s
-  - ⚠️ UN-VLESS-01
-  - ⚠️ 🇸🇪 瑞典 (Sweden) 436 - xiaohe
-  - ⚠️ [NoMoreWalls#273] 🇷🇺 俄罗斯 | RUS
-  - ⚠️ 🇺🇦 乌克兰 (Ukraine) 416
-  - ⚠️ 🇳🇱 荷兰 (Netherlands) 403
-  - ⚠️ [zhuhaiuk#023] DE - zhuhai.uk 02
+  - ⚠️ JP日本-378
+  - ⚠️ 🇯🇵JP_56|583KB/s|F003-260618
+  - ⚠️ JP日本-418
+  - ⚠️ 🇯🇵JP_5|396KB/s|M003-260806
+  - ⚠️ JP日本-452
+  - ⚠️ [zhuhaiuk#025] JP - zhuhai.uk 02
+  - ⚠️ 🇸🇬 新加坡 (Singapore) 549 - xiaohe
+  - ⚠️ [freeSub#055] D🔴🇸🇬hos_dokng.com_731ac5ff
+  - ⚠️ 🇺🇸US_514|1.3MB/s|M003-260806
+  - ⚠️ 🇺🇸 美国 (United States) 139 - xiaohe
+  - ⚠️ 🇺🇸 美国 (United States) 350 - xiaohe
+  - ⚠️ [ermaozi#009] 🇺🇸 机场推荐:dafei.de 美国 26_IPV4
+  - ⚠️ 🇺🇸 美国 (United States) 337 - xiaohe
+  - ⚠️ 🇺🇸 美国 (United States) 145
+  - ⚠️ us|2abc|puddincat07@Telegram
+  - ⚠️ 🇳🇱NL_251|2.8MB/s|M003-260806
+  - ⚠️ 🇫🇷FR_171|5.0MB/s|S004-260618
+  - ⚠️ 🇳🇱NL_249|3.1MB/s|M003-260806
+  - ⚠️ 🇪🇸ES_25|4.1MB/s|M003-260806
+  - ⚠️ 🇪🇸ES_21|3.8MB/s|M003-260806
+  - ⚠️ 🇷🇺RU_5|130KB/s|K001-260618
+  - ⚠️ 🇫🇷FR_172|2.0MB/s|M003-260806
+  - ⚠️ 🇫🇷FR_173|3.7MB/s|M003-260806
+  - ⚠️ 🇩🇪DE_133|3.4MB/s|M001-260618
+  - ⚠️ 🇩🇪DE_112|2.5MB/s|M003-260806
   - ⚠️ 🇬🇧 英国 | GBR
-  - ⚠️ 🇫🇮FI_20|1.9MB/s|M003-260806
-  - '⚠️ [NoMoreWalls#092] 🇱🇻 拉脱维亚 | LVA #1'
-  - ⚠️ 🇨🇦 加拿大 (Canada) 440 - aceo
-  - ⚠️ 🇨🇦 加拿大 (Canada) 105
-  - ⚠️ 🇨🇦 加拿大 (Canada) 632 - xiaohe
-  - ⚠️ [free18#016] 🇷🇺_俄罗斯 (4)
-  - '⚠️ [NoMoreWalls#104] 🏳[www.v2nodes.com] vless- #7'
-  - ⚠️ [free18#015] 🇷🇺_俄罗斯 (2)
-  - ⚠️ 🇩🇪 德国 | DEU 2
-  - ⚠️ 🇳🇱 荷兰 (Netherlands) 475
-  - ⚠️ 🇬🇧 英国 | GBR 3
-  - ⚠️ 🇵🇱PL_18|460KB/s|M003-260806
-  - '⚠️ [NoMoreWalls#202] 🇩🇪 德国 | DEU #4'
-  - ⚠️ 🇫🇷 法国 (France) 342 - xiaohe
-  - ⚠️ 🇰🇷KR_52|403KB/s|M003-260806
-  - ⚠️ 🇺🇸US_535
-  - ⚠️ [NoMoreWalls#090] 🇰🇷[www.v2nodes.com] vless-KR-1...
-  - ⚠️ JP日本-219
-  - ⚠️ JP日本-263
-  - ⚠️ [zhuhaiuk#013] CN - zhuhai.uk
-  - ⚠️ JP日本-353
-  - ⚠️ JP日本-443
-  - ⚠️ JP日本-311
-  - ⚠️ JP日本-395
-  - ⚠️ JP日本-437
-  - ⚠️ JP日本-560
-  - ⚠️ JP日本-866
-  - ⚠️ JP日本-922
-  - ⚠️ 🇸🇬SG_81|1.0MB/s|M003-260806
-  - ⚠️ 🇸🇬SG_1|1009KB/s|A004-260618
-  - ⚠️ 🇸🇬SG_76|614KB/s|A004-260618
-  - ⚠️ JP日本-464
-  - ⚠️ 🇸🇬SG_84|277KB/s|M003-260806
-  - ⚠️ JP日本-584
-  - ⚠️ JP日本-480
-  - ⚠️ JP日本-684
-  - ⚠️ JP日本-441
-  - ⚠️ 🇯🇵JP_28|694KB/s|F003-260618
-  - ⚠️ JP日本-316
-  - ⚠️ 香港 43
-  - ⚠️ 🇭🇰 中国香港 (Hong Kong) 686 - xiaohe
-  - ⚠️ 🇰🇷KR_53|377KB/s|M003-260806
-  - ⚠️ [Eternity#093] 🇬🇧GB-141.98.101.179-0217 | 0.044MB
-  - ⚠️ 🇺🇸 美国 (United States) 165 - xiaohe
-  - ⚠️ 🇺🇸 美国 (United States) 149 - xiaohe
-  - ⚠️ 🇺🇸US_756|1.4MB/s
-  - ⚠️ 🇺🇸 美国 | USA 6
-  - ⚠️ 🇺🇸US_577|1.3MB/s|S001-260618
-  - ⚠️ 🇺🇸 美国 | USA 5
-  - ⚠️ 🇺🇸US_512
-  - ⚠️ 🇺🇸 美国 | USA 2
-  - ⚠️ 未知 VLESS-644 | free-nodes
-  - ⚠️ hysteria2-1853501557
-  - ⚠️ 🇩🇪DE_128|4.4MB/s|M003-260806
-  - ⚠️ 🇩🇪DE_100|1.2MB/s|M003-260806
-  - ⚠️ 🇫🇷FR_157|1.1MB/s|M003-260806
-  - ⚠️ 🇱🇮 LI_03
-  - ⚠️ 🇰🇷 韩国 | KOR 3
-  - ⚠️ 🇷🇴 罗马尼亚 | ROU
-  - ⚠️ 🇩🇪DE_95|433KB/s|S001-260618
-  - ⚠️ 🇪🇸 西班牙 | ESP 2
-  - ⚠️ 🇫🇷FR_142|1.6MB/s|B007-260618
-  - ⚠️ 🇰🇿KZ_4|1002KB/s
-  - ⚠️ 🇩🇪DE_83|870KB/s|M002-260618
-  - ⚠️ 🇳🇱NL_264|2.2MB/s|M003-260806
-  - ⚠️ 🇱🇻LV_15|1.1MB/s|M003-260806
-  - ⚠️ 🇻🇳 越南 (Vietnam) 621 - xiaohe
-  - ⚠️ 🇨🇦 加拿大 (Canada) 631 - xiaohe
-  - ⚠️ 🇨🇦 加拿大 (Canada) 630 - xiaohe
-  - ⚠️ 🇨🇿 捷克 (Czech) 435 - xiaohe
-  - ⚠️ 🇩🇪DE_112|3.4MB/s|M003-260806
-  - ⚠️ 🇳🇱NL_268|440KB/s|M003-260806
-  - ⚠️ 🇩🇪DE_109|3.2MB/s|M003-260806
-  - ⚠️ 🇫🇷FR_77|87KB/s|M003-260806
-  - ⚠️ 🇵🇱 波兰 (Poland) 629 - xiaohe
+  - ⚠️ 🇩🇪DE_125|3.0MB/s|P002-260618
+  - ⚠️ 🇩🇪DE_118|3.5MB/s|M003-260806
+  - ⚠️ 🇩🇪DE_123|2.6MB/s|A003-260618
+  - ⚠️ 🇩🇪 德国 | DEU 4
   - ⚠️ 🇩🇪 德国 | DEU
-  - ⚠️ 🇪🇸ES_48|133KB/s|M003-260806
-  - ⚠️ 🇳🇱NL_281|157KB/s|M003-260806
+  - ⚠️ 🇩🇪DE_97|1.2MB/s|M003-260806
+  - ⚠️ 🇩🇪DE_139|3.0MB/s|M003-260806
+  - ⚠️ 🇩🇪DE_135|3.2MB/s|M003-260806
+  - ⚠️ 🇩🇪DE_49|801KB/s|M003-260806
+  - ⚠️ 🇩🇪DE_100|1.2MB/s|A001-260618
+  - ⚠️ 🇨🇭CH_25|2.5MB/s|M003-260806
+  - ⚠️ 🇩🇪DE_120|3.4MB/s|M003-260806
+  - ⚠️ [AutoMerge#060] 🇷🇺 俄罗斯 | RUS 3
+  - ⚠️ 🇵🇱PL_25|2.4MB/s|M003-260806
+  - ⚠️ 🇵🇱PL_27|739KB/s|M003-260806
+  - ⚠️ 🇵🇱PL_26|3.1MB/s|M003-260806
+  - ⚠️ 🇫🇮FI_29|1.4MB/s|M003-260806
+  - ⚠️ 🇵🇱PL_24|1.2MB/s|M003-260806
+  - ⚠️ 🇸🇦SA_1|993KB/s|M002-260618
+  - ⚠️ 🇩🇪 德国 (Germany) 581 - xiaohe
+  - ⚠️ [NoMoreWalls#096] 🇰🇷[www.v2nodes.com] vless-KR-1...
+  - ⚠️ [free18#141] 🇳🇱_荷兰 (21)
+  - '⚠️ [NoMoreWalls#031] @OutlineReleasedKey #4'
+  - ⚠️ 🇩🇪 德国 | DEU 11
+  - ⚠️ 🇨🇦 加拿大 (Canada) 379 - aceo
+  - ⚠️ 🇨🇦 加拿大 (Canada) 592 - xiaohe
+  - ⚠️ 🇨🇦 加拿大 (Canada) 612 - xiaohe
+  - ⚠️ [zhuhaiuk#029] VN - zhuhai.uk 02
+  - ⚠️ [zhuhaiuk#028] VN - zhuhai.uk
+  - ⚠️ 🇨🇦 加拿大 (Canada) 605 - xiaohe
+  - ⚠️ [freeSub#037] A🟢🇹🇭res[💬🐙🔍]_dokng.com_441fecdf
+  - ⚠️ 🇩🇪DE_140|231KB/s|M003-260806
+  - ⚠️ 🇩🇪 德国 | DEU 13
+  - ⚠️ 🇫🇮FI_23|627KB/s|M003-260806
+  - ⚠️ [zhuhaiuk#009] NL - zhuhai.uk 04
+  - ⚠️ 🇦🇺 澳大利亚 (Australia) 598 - xiaohe
+  - ⚠️ [free18#135] 🇩🇪_德国 (29)
+  - ⚠️ [free18#165] 🇯🇵_日本 (8)
+  - ⚠️ 🇫🇮FI_30|688KB/s|M003-260806
+  - ⚠️ 🇬🇧GB_25|1.4MB/s|A004-260618
+  - ⚠️ 🇨🇭CH_27|765KB/s|M003-260806
+  - ⚠️ JP日本-236
+  - ⚠️ 🇳🇱 荷兰 | NLD 2
+  - ⚠️ JP日本-333
+  - ⚠️ 🇳🇱NL_243|410KB/s|M003-260806
+  - ⚠️ JP日本-314
+  - ⚠️ [AutoMerge#036] 🇪🇪EE_2|2.2MB/s
+  - ⚠️ JP日本-342
+  - ⚠️ JP日本-198
+  - ⚠️ [ermaozi#001] 🇺🇸_US_美国_IPV4
+  - ⚠️ JP日本-230
+  - ⚠️ JP日本-350
+  - ⚠️ JP日本-248
+  - ⚠️ JP日本-129
+  - ⚠️ JP日本-362
+  - ⚠️ JP日本-140
+  - ⚠️ JP日本-330
+  - ⚠️ JP日本-496
+  - ⚠️ JP日本-270
+  - ⚠️ JP日本-304
+  - ⚠️ JP日本-453
+  - ⚠️ [freeSub#045] A🟢🇮🇳res[🤖💬📺🎵]_dokng.com_60704389
+  - ⚠️ JP日本-93
+  - ⚠️ JP日本-194
+  - ⚠️ 🇭🇰 香港 | HKG 4
+  - ⚠️ 🇯🇵 日本 | JPN
+  - ⚠️ JP日本-242
+  - ⚠️ JP日本-484
+  - ⚠️ JP日本-207
+  - ⚠️ 🇯🇵 日本 (Japan) 29
+  - ⚠️ JP日本-420
+  - ⚠️ JP日本-294
+  - ⚠️ 🇸🇬SG_99|952KB/s|M003-260806
+  - ⚠️ JP日本-457
+  - ⚠️ JP日本-483
+  - ⚠️ 🇸🇬 新加坡 (Singapore) 541 - xiaohe
+  - ⚠️ 🇸🇬 新加坡 (Singapore) 538 - xiaohe
+  - ⚠️ 🇸🇬SG_3|1020KB/s|M002-260618
+  - ⚠️ JP日本-366
+  - ⚠️ 🇯🇵 日本 | JPN 3
+  - ⚠️ 🇯🇵 日本 | JPN 2
+  - ⚠️ 🇸🇬SG_95|568KB/s|A004-260618
+  - ⚠️ JP日本-407
+  - ⚠️ JP日本-217
+  - ⚠️ JP日本-422
+  - ⚠️ JP日本-141
+  - ⚠️ 🇯🇵JP_59|245KB/s|A001-260618
+  - ⚠️ 🇸🇬SG_100|212KB/s|M003-260806
+  - ⚠️ 🇭🇰HK_79|156KB/s|C001-260618
+  - ⚠️ 🇸🇬SG_76|501KB/s|M003-260806
+  - ⚠️ JP日本-303
+  - ⚠️ JP日本-466
+  - ⚠️ 🇯🇵JP_60|574KB/s|B006-260618
+  - ⚠️ JP日本-460
+  - ⚠️ JP日本-227
+  - ⚠️ 🇯🇵JP_54|75KB/s|F003-260618
+  - ⚠️ 🇯🇵JP_43|94KB/s|M003-260806
+  - ⚠️ JP日本-396
+  - ⚠️ 🇯🇵JP_48|104KB/s|M003-260806
+  - ⚠️ 🇯🇵JP_44|78KB/s|B007-260618
+  - ⚠️ [free18#159] 🇰🇷_韩国 (4)
+  - ⚠️ 🇰🇷 韩国 (South Korea) 647 - xiaohe
+  - ⚠️ 🇺🇸US_413|608KB/s|M003-260806
+  - ⚠️ 🇺🇸US_437|136KB/s|K001-260618
+  - ⚠️ 🇺🇸 美国 | USA 5
+  - ⚠️ 🇺🇸 美国 | USA 3
+  - ⚠️ hysteria2-1853501557
+  - ⚠️ trojan-1924748552
+  - ⚠️ xx|0291|puddincat07@Telegram
+  - ⚠️ 🇳🇱NL_101|3.3MB/s|A004-260618
+  - ⚠️ 🇰🇷KR_43|566KB/s|M003-260806
+  - ⚠️ 🇳🇱 荷兰 | NLD 5
+  - ⚠️ 🇩🇪DE_73|1.1MB/s|M003-260806
+  - ⚠️ 🇩🇪DE_83|486KB/s|B007-260618
+  - ⚠️ 🇳🇱 荷兰 (Netherlands) 375 - xiaohe
+  - ⚠️ 🇫🇷FR_161|156KB/s|M003-260806
+  - ⚠️ 🇩🇪DE_101|1.1MB/s|M003-260806
+  - ⚠️ 🇳🇱NL_234|4.6MB/s|M003-260806
+  - ⚠️ 🇳🇱NL_246|582KB/s|M003-260806
+  - ⚠️ 🇩🇪DE_74|589KB/s|B007-260618
+  - ⚠️ 🇩🇪 德国 | DEU 6
+  - ⚠️ 🇩🇪 德国 | DEU 2
+  - ⚠️ 🇬🇧GB_30|1.5MB/s|K001-260618
+  - ⚠️ 🇨🇭CH_26|322KB/s|M003-260806
   - ⚠️ 🇬🇧 英国 | GBR 2
-  - ⚠️ 🇩🇪DE_135|207KB/s|M001-260618
-  - ⚠️ 🇳🇱NL_207|154KB/s|M003-260806
-  - ⚠️ 🇳🇱NL_216|67KB/s|M003-260806
-  - ⚠️ 🇰🇷KR_39|176KB/s|R002-260618
-  - ⚠️ 🇳🇱NL_165|134KB/s|M003-260806
-  - ⚠️ 🇮🇳IN_10|447KB/s|M003-260806
-  - ⚠️ 🇫🇮FI_13|77KB/s|M003-260806
-  - ⚠️ 🇪🇸 西班牙 (Spain) 638 - xiaohe
-  - ⚠️ 🇬🇧GB_24|292KB/s|A004-260618
+  - ⚠️ 🇩🇪 德国 | DEU 12
+  - ⚠️ 🇷🇺 俄罗斯 | RUS 2
+  - ⚠️ 🇩🇪DE_54|3.0MB/s|B007-260618
+  - ⚠️ 🇩🇪 德国 | DEU 7
+  - ⚠️ 🇮🇩 印尼 | IDN
+  - ⚠️ 🇰🇷KR_36|211KB/s|R002-260618
+  - ⚠️ 🇫🇷FR_62|705KB/s|M003-260806
+  - ⚠️ 🇰🇷KR_38|509KB/s|S001-260618
+  - ⚠️ 🇹🇼TW_38|577KB/s|M003-260806
+  - ⚠️ 🇫🇷FR_55|256KB/s|M003-260806
+  - ⚠️ ❓Other_15|169KB/s|R002-260618
+  - ⚠️ 🇩🇪 德国 | DEU 16
+  - ⚠️ 🇹🇭 泰国 | THA
+  - ⚠️ ❓Other_26|266KB/s|A001-260618
+  - ⚠️ 🇩🇪 德国 | DEU 5
+  - ⚠️ 🇦🇹AT_5|1.0MB/s|M003-260806
+  - ⚠️ 🇹🇭TH_24|665KB/s|S004-260618
+  - ⚠️ 🇮🇳IN_16|562KB/s|M003-260806
+  - ⚠️ 🇩🇪 德国 | DEU 3
+  - ⚠️ 🇩🇪 德国 | DEU 15
+  - ⚠️ 🇫🇮FI_20|1.6MB/s|B007-260618
+  - ⚠️ 🇫🇷FR_142|466KB/s|M003-260806
+  - ⚠️ 🇸🇪SE_13|697KB/s|S004-260618
+  - ⚠️ 🇮🇹IT_24|4.6MB/s|M003-260806
+  - ⚠️ 🇪🇸 西班牙 | ESP 2
+  - ⚠️ 🇩🇪 德国 | DEU 14
+  - ⚠️ 🇵🇱PL_3|1.1MB/s|M003-260806
+  - ⚠️ 🇳🇱NL_232|1.8MB/s|M003-260806
+  - ⚠️ 🇩🇪DE_114|565KB/s|S004-260618
+  - ⚠️ 🇩🇪 德国 | DEU 10
+  - ⚠️ 🇳🇱NL_169|1.7MB/s|M003-260806
+  - ⚠️ 🇳🇱NL_159|167KB/s|M003-260806
+  - ⚠️ 🇦🇪AE_1|295KB/s|T001-260618
+  - ⚠️ 🇳🇱NL_156|340KB/s|M003-260806
+  - ⚠️ 🇰🇷KR_35|441KB/s|A004-260618
+  - ⚠️ 🇩🇪 德国 (Germany) 507 - xiaohe
+  - ⚠️ 🇩🇪DE_78|294KB/s|M003-260806
+  - ⚠️ 未知 VMESS-1350 | free-nodes
+  - ⚠️ 🇩🇪 德国 | DEU 9
+  - ⚠️ 🇳🇱NL_245|352KB/s|M003-260806
+  - ⚠️ 🇳🇱NL_233|210KB/s|M003-260806
+  - ⚠️ 🇹🇼 🇨🇳 台湾 | TWN
   url: http://cp.cloudflare.com/generate_204
   interval: 120
   tolerance: 50
@@ -1786,9 +2328,8 @@ proxy-groups:
 - name: HK-POOL
   type: url-test
   proxies:
-  - ⚠️ 🇭🇰HK_94|670KB/s|C001-260618
-  - ⚠️ 香港 43
-  - ⚠️ 🇭🇰 中国香港 (Hong Kong) 686 - xiaohe
+  - ⚠️ 🇭🇰 香港 | HKG 4
+  - ⚠️ 🇭🇰HK_79|156KB/s|C001-260618
   url: http://cp.cloudflare.com/generate_204
   interval: 120
   tolerance: 50
@@ -1798,29 +2339,58 @@ proxy-groups:
 - name: JP-POOL
   type: url-test
   proxies:
-  - ⚠️ JP日本-147
-  - ⚠️ 🇯🇵JP_3|142KB/s|M003-260806
+  - ⚠️ JP日本-378
+  - ⚠️ 🇯🇵JP_56|583KB/s|F003-260618
+  - ⚠️ JP日本-418
+  - ⚠️ 🇯🇵JP_5|396KB/s|M003-260806
+  - ⚠️ JP日本-452
+  - ⚠️ [zhuhaiuk#025] JP - zhuhai.uk 02
+  - ⚠️ [free18#165] 🇯🇵_日本 (8)
+  - ⚠️ JP日本-236
+  - ⚠️ JP日本-333
+  - ⚠️ JP日本-314
+  - ⚠️ JP日本-342
+  - ⚠️ JP日本-198
+  - ⚠️ JP日本-230
+  - ⚠️ JP日本-350
+  - ⚠️ JP日本-248
+  - ⚠️ JP日本-129
+  - ⚠️ JP日本-362
+  - ⚠️ JP日本-140
+  - ⚠️ JP日本-330
+  - ⚠️ JP日本-496
+  - ⚠️ JP日本-270
+  - ⚠️ JP日本-304
+  - ⚠️ JP日本-453
+  - ⚠️ JP日本-93
+  - ⚠️ JP日本-194
+  - ⚠️ 🇯🇵 日本 | JPN
+  - ⚠️ JP日本-242
+  - ⚠️ JP日本-484
+  - ⚠️ JP日本-207
+  - ⚠️ 🇯🇵 日本 (Japan) 29
+  - ⚠️ JP日本-420
+  - ⚠️ JP日本-294
+  - ⚠️ JP日本-457
+  - ⚠️ JP日本-483
+  - ⚠️ JP日本-366
+  - ⚠️ 🇯🇵 日本 | JPN 3
   - ⚠️ 🇯🇵 日本 | JPN 2
-  - ⚠️ [free18#128] 🇯🇵_日本 (19)
-  - ⚠️ JP日本-454
-  - '⚠️ [NoMoreWalls#088] 🇯🇵 日本 | JPN #1'
-  - ⚠️ JP日本-219
-  - ⚠️ JP日本-263
-  - ⚠️ JP日本-353
-  - ⚠️ JP日本-443
-  - ⚠️ JP日本-311
-  - ⚠️ JP日本-395
-  - ⚠️ JP日本-437
-  - ⚠️ JP日本-560
-  - ⚠️ JP日本-866
-  - ⚠️ JP日本-922
-  - ⚠️ JP日本-464
-  - ⚠️ JP日本-584
-  - ⚠️ JP日本-480
-  - ⚠️ JP日本-684
-  - ⚠️ JP日本-441
-  - ⚠️ 🇯🇵JP_28|694KB/s|F003-260618
-  - ⚠️ JP日本-316
+  - ⚠️ JP日本-407
+  - ⚠️ JP日本-217
+  - ⚠️ JP日本-422
+  - ⚠️ JP日本-141
+  - ⚠️ 🇯🇵JP_59|245KB/s|A001-260618
+  - ⚠️ JP日本-303
+  - ⚠️ JP日本-466
+  - ⚠️ 🇯🇵JP_60|574KB/s|B006-260618
+  - ⚠️ JP日本-460
+  - ⚠️ JP日本-227
+  - ⚠️ 🇯🇵JP_54|75KB/s|F003-260618
+  - ⚠️ 🇯🇵JP_43|94KB/s|M003-260806
+  - ⚠️ JP日本-396
+  - ⚠️ 🇯🇵JP_48|104KB/s|M003-260806
+  - ⚠️ 🇯🇵JP_44|78KB/s|B007-260618
   url: http://cp.cloudflare.com/generate_204
   interval: 120
   tolerance: 50
@@ -1830,27 +2400,18 @@ proxy-groups:
 - name: US-POOL
   type: url-test
   proxies:
-  - ⚠️ 🇺🇸US_752|1.1MB/s|S004-260618
-  - ⚠️ 🇺🇸US_761|1.4MB/s|M003-260806
-  - ⚠️ 🇺🇸US_738|1.6MB/s|M003-260806
-  - ⚠️ 🇺🇸US_735|1.9MB/s|S004-260618
-  - ⚠️ 🇺🇸 美国 (United States) 174 - xiaohe
-  - ⚠️ 🇺🇸US_745|728KB/s|M003-260806
-  - ⚠️ 🇺🇸US_605|566KB/s|M003-260806
-  - ⚠️ 🇺🇸 美国 (United States) 525 - xiaohe
-  - ⚠️ 🇺🇸 美国 (United States) 441 - xiaohe
-  - ⚠️ 🇺🇸 美国 (United States) 78
-  - ⚠️ 🇺🇸 美国 (United States) 47
-  - ⚠️ 🇺🇸 美国 (United States) 342 - aceo
-  - ⚠️ 🇺🇸US_535
-  - ⚠️ 🇺🇸 美国 (United States) 165 - xiaohe
-  - ⚠️ 🇺🇸 美国 (United States) 149 - xiaohe
-  - ⚠️ 🇺🇸US_756|1.4MB/s
-  - ⚠️ 🇺🇸 美国 | USA 6
-  - ⚠️ 🇺🇸US_577|1.3MB/s|S001-260618
+  - ⚠️ 🇺🇸US_514|1.3MB/s|M003-260806
+  - ⚠️ 🇺🇸 美国 (United States) 139 - xiaohe
+  - ⚠️ 🇺🇸 美国 (United States) 350 - xiaohe
+  - ⚠️ [ermaozi#009] 🇺🇸 机场推荐:dafei.de 美国 26_IPV4
+  - ⚠️ 🇺🇸 美国 (United States) 337 - xiaohe
+  - ⚠️ 🇺🇸 美国 (United States) 145
+  - ⚠️ us|2abc|puddincat07@Telegram
+  - ⚠️ [ermaozi#001] 🇺🇸_US_美国_IPV4
+  - ⚠️ 🇺🇸US_413|608KB/s|M003-260806
+  - ⚠️ 🇺🇸US_437|136KB/s|K001-260618
   - ⚠️ 🇺🇸 美国 | USA 5
-  - ⚠️ 🇺🇸US_512
-  - ⚠️ 🇺🇸 美国 | USA 2
+  - ⚠️ 🇺🇸 美国 | USA 3
   url: http://cp.cloudflare.com/generate_204
   interval: 120
   tolerance: 50
@@ -1860,34 +2421,36 @@ proxy-groups:
 - name: AI-POOL
   type: url-test
   proxies:
-  - ⚠️ 未知 VLESS-644 | free-nodes
-  - ⚠️ 🇺🇸US_752|1.1MB/s|S004-260618
-  - ⚠️ 🇺🇸US_761|1.4MB/s|M003-260806
-  - ⚠️ 🇺🇸US_738|1.6MB/s|M003-260806
-  - ⚠️ 🇺🇸US_735|1.9MB/s|S004-260618
-  - ⚠️ 🇺🇸 美国 (United States) 165 - xiaohe
-  - ⚠️ 🇺🇸 美国 (United States) 149 - xiaohe
-  - ⚠️ 🇺🇸 美国 (United States) 174 - xiaohe
-  - ⚠️ 🇬🇧GB_45|4.7MB/s|M003-260806
-  - ⚠️ 🇺🇸US_745|728KB/s|M003-260806
-  - ⚠️ 🇫🇷FR_153|4.4MB/s|S004-260618
-  - ⚠️ 🇬🇧GB_46|526KB/s|M003-260806
-  - ⚠️ 🇺🇸US_605|566KB/s|M003-260806
-  - ⚠️ [Eternity#093] 🇬🇧GB-141.98.101.179-0217 | 0.044MB
-  - ⚠️ 🇳🇱 荷兰 | NLD
-  - ⚠️ 🇩🇪DE_122|397KB/s|M003-260806
-  - ⚠️ JP日本-353
-  - ⚠️ JP日本-443
-  - ⚠️ JP日本-311
-  - ⚠️ JP日本-395
-  - ⚠️ JP日本-437
-  - ⚠️ JP日本-560
-  - ⚠️ JP日本-866
-  - ⚠️ JP日本-922
-  - ⚠️ JP日本-147
-  - ⚠️ JP日本-263
-  - ⚠️ JP日本-454
-  - ⚠️ 🇪🇸ES_46|2.8MB/s|M003-260806
+  - ⚠️ 🇺🇸US_514|1.3MB/s|M003-260806
+  - ⚠️ 🇳🇱NL_251|2.8MB/s|M003-260806
+  - ⚠️ 🇺🇸 美国 (United States) 139 - xiaohe
+  - ⚠️ 🇫🇷FR_171|5.0MB/s|S004-260618
+  - ⚠️ 🇳🇱NL_249|3.1MB/s|M003-260806
+  - ⚠️ 🇳🇱NL_243|410KB/s|M003-260806
+  - ⚠️ trojan-1924748552
+  - ⚠️ 🇪🇸ES_25|4.1MB/s|M003-260806
+  - ⚠️ 🇪🇸ES_21|3.8MB/s|M003-260806
+  - ⚠️ 🇳🇱 荷兰 | NLD 2
+  - ⚠️ 🇷🇺RU_5|130KB/s|K001-260618
+  - ⚠️ 🇫🇷FR_172|2.0MB/s|M003-260806
+  - ⚠️ 🇩🇪 德国 | DEU 13
+  - ⚠️ 🇫🇷FR_173|3.7MB/s|M003-260806
+  - ⚠️ 🇩🇪DE_133|3.4MB/s|M001-260618
+  - ⚠️ 🇩🇪DE_112|2.5MB/s|M003-260806
+  - ⚠️ 🇺🇸 美国 (United States) 350 - xiaohe
+  - ⚠️ 🇩🇪DE_140|231KB/s|M003-260806
+  - ⚠️ 🇬🇧 英国 | GBR
+  - ⚠️ 🇩🇪DE_125|3.0MB/s|P002-260618
+  - ⚠️ JP日本-378
+  - ⚠️ JP日本-236
+  - ⚠️ JP日本-129
+  - ⚠️ JP日本-140
+  - ⚠️ JP日本-93
+  - ⚠️ 🇯🇵JP_56|583KB/s|F003-260618
+  - ⚠️ JP日本-418
+  - ⚠️ JP日本-230
+  - ⚠️ JP日本-350
+  - ⚠️ JP日本-362
   url: http://cp.cloudflare.com/generate_204
   interval: 180
   tolerance: 50
