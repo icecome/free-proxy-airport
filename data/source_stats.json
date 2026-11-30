@@ -2,7 +2,6 @@
  "https://raw.githubusercontent.com/snakem982/proxypool/main/source/clash-meta-2.yaml": {
   "history": [
    62,
-   62,
    63,
    63,
    47,
@@ -10,16 +9,16 @@
    64,
    63,
    64,
-   64
+   64,
+   63
   ],
   "dead_streak": 0,
-  "last_count": 64,
-  "updated_at": 1795952104,
+  "last_count": 63,
+  "updated_at": 1796043586,
   "priority": 1.0
  },
  "https://raw.githubusercontent.com/cbusifabcap/daily_free_vpn/main/sub/V2Ray.yml": {
   "history": [
-   415,
    1205,
    1575,
    1964,
@@ -28,16 +27,16 @@
    421,
    1679,
    1413,
-   397
+   397,
+   393
   ],
   "dead_streak": 0,
-  "last_count": 397,
-  "updated_at": 1795952104,
+  "last_count": 393,
+  "updated_at": 1796043586,
   "priority": 1.0
  },
  "https://raw.githubusercontent.com/yy1588133/proxy-pool/main/clash.yaml": {
   "history": [
-   1193,
    1193,
    941,
    858,
@@ -46,16 +45,16 @@
    728,
    733,
    855,
-   751
+   751,
+   666
   ],
   "dead_streak": 0,
-  "last_count": 751,
-  "updated_at": 1795952104,
+  "last_count": 666,
+  "updated_at": 1796043586,
   "priority": 1.0
  },
  "https://raw.githubusercontent.com/bily1258-design/beimi/main/output/clash.yaml": {
   "history": [
-   751,
    751,
    786,
    768,
@@ -64,16 +63,16 @@
    722,
    895,
    728,
-   737
+   737,
+   792
   ],
   "dead_streak": 0,
-  "last_count": 737,
-  "updated_at": 1795952104,
+  "last_count": 792,
+  "updated_at": 1796043586,
   "priority": 1.0
  },
  "https://raw.githubusercontent.com/chenzhihan1751-cyber/node-sub-zixf/main/sub/v2ray.txt": {
   "history": [
-   726,
    726,
    717,
    722,
@@ -82,16 +81,16 @@
    692,
    769,
    759,
-   700
+   700,
+   690
   ],
   "dead_streak": 0,
-  "last_count": 700,
-  "updated_at": 1795952104,
+  "last_count": 690,
+  "updated_at": 1796043586,
   "priority": 1.0
  },
  "https://raw.githubusercontent.com/cheshi888/freesub-v2/main/output/clash.yaml": {
   "history": [
-   675,
    675,
    763,
    723,
@@ -100,16 +99,16 @@
    680,
    686,
    648,
-   656
+   656,
+   670
   ],
   "dead_streak": 0,
-  "last_count": 656,
-  "updated_at": 1795952104,
+  "last_count": 670,
+  "updated_at": 1796043586,
   "priority": 1.0
  },
  "https://raw.githubusercontent.com/meroseem/acaesub/main/output/clash.yaml": {
   "history": [
-   343,
    343,
    482,
    479,
@@ -118,16 +117,16 @@
    415,
    467,
    401,
-   376
+   376,
+   398
   ],
   "dead_streak": 0,
-  "last_count": 376,
-  "updated_at": 1795952104,
+  "last_count": 398,
+  "updated_at": 1796043586,
   "priority": 1.0
  },
  "https://raw.githubusercontent.com/lucas8864/freesub/main/output/clash.yaml": {
   "history": [
-   461,
    461,
    499,
    472,
@@ -136,16 +135,16 @@
    431,
    489,
    469,
-   412
+   412,
+   426
   ],
   "dead_streak": 0,
-  "last_count": 412,
-  "updated_at": 1795952104,
+  "last_count": 426,
+  "updated_at": 1796043586,
   "priority": 1.0
  },
  "https://raw.githubusercontent.com/OgdenThomas/freesub/main/output/clash.yaml": {
   "history": [
-   119,
    119,
    157,
    146,
@@ -154,29 +153,30 @@
    103,
    118,
    123,
-   112
+   112,
+   123
   ],
   "dead_streak": 0,
-  "last_count": 112,
-  "updated_at": 1795952104,
+  "last_count": 123,
+  "updated_at": 1796043586,
   "priority": 1.0
  },
  "https://raw.githubusercontent.com/v2raynnodes/clashfree/main/clash.yaml": {
   "history": [
    1,
-   1,
    0,
    0,
    1,
    0,
    0,
+   1,
    1,
    1,
    1
   ],
   "dead_streak": 0,
   "last_count": 1,
-  "updated_at": 1795952104,
+  "updated_at": 1796043586,
   "priority": 1.0
  },
  "https://raw.githubusercontent.com/v2raynnodes/v2rayfree/main/v2ray.txt": {
@@ -194,7 +194,7 @@
   ],
   "dead_streak": 0,
   "last_count": 50,
-  "updated_at": 1795952104,
+  "updated_at": 1796043586,
   "priority": 1.0
  },
  "https://raw.githubusercontent.com/kevin-sanas/free-clash-verge/main/output/clash.yaml": {
@@ -207,11 +207,12 @@
    500,
    500,
    500,
+   500,
    500
   ],
   "dead_streak": 0,
   "last_count": 500,
-  "updated_at": 1795952104,
+  "updated_at": 1796043586,
   "priority": 1.0
  },
  "https://raw.githubusercontent.com/ermaozi/get_subscribe/main/subscribe/clash.yml": {
@@ -224,11 +225,12 @@
    363,
    399,
    357,
-   365
+   365,
+   374
   ],
   "dead_streak": 0,
-  "last_count": 365,
-  "updated_at": 1795952104,
+  "last_count": 374,
+  "updated_at": 1796043586,
   "priority": 1.0
  },
  "https://raw.githubusercontent.com/share-daily/node/main/clash.yaml": {
@@ -241,11 +243,12 @@
    995,
    1008,
    1074,
-   1014
+   1014,
+   1029
   ],
   "dead_streak": 0,
-  "last_count": 1014,
-  "updated_at": 1795952104,
+  "last_count": 1029,
+  "updated_at": 1796043586,
   "priority": 1.0
  },
  "https://raw.githubusercontent.com/xituimao/spider-clash/main/output/clash.yaml": {
@@ -258,11 +261,12 @@
    37,
    40,
    54,
-   54
+   54,
+   58
   ],
   "dead_streak": 0,
-  "last_count": 54,
-  "updated_at": 1795952104,
+  "last_count": 58,
+  "updated_at": 1796043586,
   "priority": 1.0
  },
  "https://raw.githubusercontent.com/ermaozi01/free_clash_vpn/main/subscribe/clash.yml": {
@@ -275,11 +279,12 @@
    20,
    5,
    12,
-   7
+   7,
+   10
   ],
   "dead_streak": 0,
-  "last_count": 7,
-  "updated_at": 1795952104,
-  "priority": 0.3
+  "last_count": 10,
+  "updated_at": 1796043586,
+  "priority": 1.0
  }
 }
