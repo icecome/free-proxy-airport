@@ -2,18 +2,29 @@ name: AI Self-Healing Proxy v7
 
 on:
   schedule:
-    # Every 6 hours. A full run (collect -> url-test -> bandwidth gate) costs
-    # 40-50 min, so a 30-min cron meant >100% duty cycle: runs piled up, queued
-    # runs were cancelled, and GitHub throttled/suspended the schedule
-    # (observed 2026-11-01 onward: zero schedule triggers for 3 weeks).
-    # ~50 min every 6h = ~14% duty cycle, well inside the free-tier budget.
-    - cron: "0 3 * * *"
+    # Every 3 days, fixed day-of-month (1,4,7,...,28) at 03:00 UTC.
+    #
+    # Why 3 days and not daily: the daily schedule was being delayed 8-10h and
+    # silently dropped. Measured over 2026-11-23..12-03: cron declared 03:00
+    # UTC but every run actually started 11:24-13:19 UTC, and 12-01 / 12-02
+    # produced no run at all. That is the scheduler backlog GitHub applies when
+    # a repo's scheduled jobs pile up; the observable effect is a subscription
+    # that silently stops refreshing.
+    #
+    # Why fixed days instead of "*/3": day-of-month stepping resets at every
+    # month boundary, so */3 fires on 1-31, 2-01, 3-01 — three 1-day gaps per
+    # quarter. Fixed days give 3-day gaps with a 4-day gap at month end, which
+    # is the behaviour we actually want.
+    - cron: "0 3 1,4,7,10,13,16,19,22,25,28 * *"
   workflow_dispatch:
   push:
     branches: [main]
     paths:
+      # Only inputs that change the collected set. Code changes used to trigger
+      # a full 40-70 min collection too (5 of 7 historical push runs), which
+      # doubled the effective run rate and fed the backlog above. Editing
+      # airport/** now takes effect on the next scheduled run.
       - "sources.txt"
-      - "airport/**"
       - ".github/workflows/update.yml"
 
 permissions:

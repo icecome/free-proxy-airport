@@ -15,7 +15,7 @@
 | 语言 | Python 3.11+（实测 3.13.7），无类型检查器、无 linter、无打包 |
 | 依赖 | `requests`、`pyyaml`；`rescue_pass.py` 另需 `PySocks` |
 | 外部引擎 | mihomo 1.19.34（`.tools/mihomo/`）、sing-box 1.14.4（`.tools/sing-box-1.14.4/`） |
-| CI | GitHub Actions，每日 03:00 UTC，`timeout-minutes: 90` |
+| CI | GitHub Actions，每 3 天（1/4/7/…/28 日）03:00 UTC，`timeout-minutes: 90` |
 | 发布产物 | `output/clash.yaml` + `docs/clash.yaml`，两份必须字节一致 |
 | 订阅 URL | `https://icecome.github.io/free-proxy-airport/clash.yaml` |
 
@@ -170,10 +170,10 @@ assert len(out) == 8                                                # ❌ 常量
 sing-box 说 OK 而 mihomo 说不行的节点，仍记 failed，但 `stage` 标 `engine-mismatch`。
 依据：`docs/clash.yaml` 被 Clash/mihomo 类客户端加载，其他引擎的判定只是证据。
 
-**R4 凭据级去重只对 vmess/vless/trojan/ss 成立。**
-socks5/http 一律按 endpoint 认身份。
-依据：socks5 的 `password` 常是公共默认值（实测 6 个节点同为 `Og==`），
-按凭据折叠会把互不相干的家宽出口删掉。
+**R4 去重按实测出口 IP 认身份，不按凭据。**
+`publish_verified.py` 的 `identity_key()` 取 `exit:<ip>`，拿不到出口才回落到 endpoint。
+依据：2026-12-03 实测 10 条 ss 节点共用同一密码和同一 cipher，出口 IP 却是 10 个不同的
+`80.174.118.x`；按凭据去重只留 1 条、白丢 9 个可用出口。
 
 **R5 写 `docs/clash.yaml` 必须与 `output/clash.yaml` 字节一致。**
 依据：CI 用 `cmp --silent` 强校验，不一致直接红；且 `docs/` 是 Pages 源，只认这一份。

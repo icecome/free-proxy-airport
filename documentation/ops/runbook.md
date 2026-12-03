@@ -8,7 +8,7 @@
 
 ### 1.1 云端自动发布（无需人工）
 
-CI `.github/workflows/update.yml` 每天 03:00 UTC 跑一次：
+CI `.github/workflows/update.yml` 每 3 天（1/4/7/…/28 日）03:00 UTC 跑一次：
 
 ```
 采集 → 测速 → 合并 NAS 判定 → 发布 → 提交 output/ 与 docs/ → 校验

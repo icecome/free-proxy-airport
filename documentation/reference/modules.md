@@ -48,7 +48,7 @@
 |---|---|---|---|---|
 | `paths.py` | 55 | 所有文件系统路径的唯一定义处 | 被所有模块 import | 无 |
 | `node_registry.py` | 137 | 时间受限的 verified/blacklist 台账，键为 `type\|server\|port\|cred` | 被读写 | `paths` |
-| `generator.py` | 2083 | 采集源 → 解析 → 去重 → 测速 → 合并 NAS 判定 → 发布 | CI cron（每日 03:00）、手动 | `paths`、`node_registry` |
+| `generator.py` | 2083 | 采集源 → 解析 → 去重 → 测速 → 合并 NAS 判定 → 发布 | CI cron（每 3 天）、手动 | `paths`、`node_registry` |
 | `cn_alive_check.py` | 146 | 对订阅里每个 `server:port` 发 TCP 连接，判"我的宽带能否触达" | 手动 | 无 |
 | `verify_nodes.py` | 434 | sing-box 起单节点 SOCKS 隧道 → 真实出口 → 判可用 | 手动、被 `rescue_pass` 复用 | `paths`、`node_registry` |
 | `local_verify.py` | 507 | mihomo 批量四阶段体检（TCP → delay → egress → 测速） | 手动 | `paths`、`node_registry` |
