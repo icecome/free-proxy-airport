@@ -95,8 +95,13 @@ def main() -> int:
         if not row.get("ok") and key in later_ok:
             row = later_ok[key]
         if row.get("ok"):
+            # exit_ip is recorded because it, not the credential, is what makes
+            # two rows the same exit: 10 ss nodes shared one password yet each
+            # had its own exit IP (measured 2026-12-03), so deduping on the
+            # credential would have thrown away 9 working exits.
             verified.append((proxy, f"{row.get('stage')} {row.get('delay')}ms "
-                                    f"{row.get('speed')}Mbps exit={row.get('exit_cc') or '?'}"))
+                                    f"{row.get('speed')}Mbps exit={row.get('exit_cc') or '?'} "
+                                    f"exit_ip={row.get('exit_ip') or '?'}"))
         else:
             note = evidence.get(key, "")
             detail = row.get("stage", "UNKNOWN")

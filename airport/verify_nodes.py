@@ -420,7 +420,10 @@ def main() -> int:
 
     Path(args.out).write_text(json.dumps(results, ensure_ascii=False, indent=1), encoding="utf-8")
     alive_names = [r["name"] for r in usable]
-    Path("verify_alive.txt").write_text("\n".join(alive_names), encoding="utf-8")
+    # Scratch output belongs in out/, never next to the code: a bare relative
+    # path would drop the file into whatever directory the caller ran from.
+    alive_path = paths.ensure_parent(paths.OUT_DIR / "verify_alive.txt")
+    alive_path.write_text("\n".join(alive_names), encoding="utf-8")
 
     print("\n=== STAGE BREAKDOWN (where nodes die) ===")
     for stage, n in stages.most_common():

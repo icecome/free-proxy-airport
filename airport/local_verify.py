@@ -309,14 +309,24 @@ def run_instance(engine: Path, proxies: list[dict], work_dir: Path, tag: str) ->
                 continue
             got_egress, cc, ip = egress(mixed_port)
             mbps = speed_test(mixed_port)
-            # The delay probe already fetched generate_204 *through* the node,
-            # which is the same egress proof the generator's pipeline accepts.
-            # Speed below MIN_MBPS is "slow", not "dead": it stays verified but
-            # is ranked last and reported, never blacklisted.
+            # "Usable" requires proof that traffic leaves through the node:
+            # either the egress probe returned a country, or a download moved
+            # bytes. A delay probe alone is NOT enough — measured 2026-12-03:
+            # 20 trojan nodes answered generate_204 through the tunnel (delay
+            # 700-2000ms) yet could not reach ip-api or pull a single byte, and
+            # sing-box independently agreed. Counting those as usable published
+            # dead rows.
+            usable = got_egress or mbps > 0
+            if not usable:
+                stage = "NO-EGRESS"
+            elif mbps >= MIN_MBPS:
+                stage = "OK"
+            else:
+                stage = "SLOW"
             results.append({
                 "proxy": p,
-                "stage": "OK" if mbps >= MIN_MBPS else "SLOW",
-                "ok": True,
+                "stage": stage,
+                "ok": usable,
                 "delay": delay,
                 "speed": round(mbps, 2),
                 "exit_cc": cc,

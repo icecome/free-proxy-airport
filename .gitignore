@@ -25,3 +25,6 @@ _*.log
 _*.json
 verify_report.json
 verify_full.json
+
+# mihomo run directories created by manual debugging (cache.db only)
+.mihomo-home*/

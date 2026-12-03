@@ -47,39 +47,34 @@ from airport import paths
 ROOT = paths.ROOT
 
 
-# Protocols whose credential identifies the upstream *service*, so the same
-# UUID/password on different CDN edges is one node published N times.
-CREDENTIAL_IDENTIFIES_SERVICE = {"vmess", "vless", "trojan", "ss", "shadowsocks",
-                                 "hysteria", "hysteria2", "tuic", "anytls"}
-# A shared password is NOT identity for these: many unrelated SOCKS5/HTTP
-# servers ship the same default ("s" / "Og==" seen 6x in this run), and
-# collapsing them would delete working, distinct exits.
-ENDPOINT_IDENTIFIES_SERVICE = {"socks5", "socks", "http", "https"}
-
-
-def credential_key(proxy: dict) -> tuple[str, str]:
+# Identity for dedupe purposes. Measured 2026-12-03: 10 ss nodes shared one
+# password and one cipher yet each exited through a DIFFERENT IP (80.174.118.x,
+# all distinct). Deduping them on the credential kept 1 and dropped 9 working
+# exits. So the credential is not the identity — the exit IP is, and only when
+# it is known. Rows without a measured exit fall back to the endpoint so they
+# are never silently collapsed.
+def identity_key(proxy: dict, exit_ip: str = "") -> tuple[str, str]:
     proto = str(proxy.get("type", "")).lower()
-    cred = str(proxy.get("uuid") or proxy.get("password") or "")
-    endpoint = f"__{proxy.get('server')}:{proxy.get('port')}"
-    if proto in ENDPOINT_IDENTIFIES_SERVICE or proto not in CREDENTIAL_IDENTIFIES_SERVICE:
-        return (proto, endpoint)
-    if not cred:
-        return (proto, endpoint)
-    return (proto, cred)
+    if exit_ip:
+        return (proto, f"exit:{exit_ip}")
+    return (proto, f"__{proxy.get('server')}:{proxy.get('port')}")
 
 
-def parse_detail(detail: str) -> tuple[float, int]:
-    """Pull (speed_mbps, delay_ms) back out of a registry detail string."""
-    speed, delay = 0.0, 0
+def parse_detail(detail: str) -> tuple[float, int, str]:
+    """Pull (speed_mbps, delay_ms, exit_ip) back out of a registry detail string."""
+    speed, delay, exit_ip = 0.0, 0, ""
     for token in str(detail or "").split():
         try:
             if token.endswith("Mbps"):
                 speed = float(token[:-4])
             elif token.endswith("ms"):
                 delay = int(token[:-2])
+            elif token.startswith("exit_ip="):
+                value = token[len("exit_ip="):]
+                exit_ip = "" if value in ("?", "") else value
         except ValueError:
             continue
-    return speed, delay
+    return speed, delay, exit_ip
 
 
 def build_metrics() -> tuple[list[g.ProxyMetric], list[str]]:
@@ -92,20 +87,20 @@ def build_metrics() -> tuple[list[g.ProxyMetric], list[str]]:
         proxy = entry.get("proxy")
         if not isinstance(proxy, dict) or not proxy.get("server"):
             continue
-        speed, delay = parse_detail(entry.get("detail", ""))
-        rows.append((credential_key(proxy), proxy, speed, delay))
+        speed, delay, exit_ip = parse_detail(entry.get("detail", ""))
+        rows.append((identity_key(proxy, exit_ip), proxy, speed, delay))
 
     best: dict[tuple[str, str], tuple[dict, float, int]] = {}
-    for cred, proxy, speed, delay in rows:
-        prev = best.get(cred)
+    for ident, proxy, speed, delay in rows:
+        prev = best.get(ident)
         if prev is None or (speed, -delay) > (prev[1], -prev[2]):
             if prev is not None:
                 dropped.append(f"{prev[0].get('server')}:{prev[0].get('port')} "
-                               f"(duplicate credential of {proxy.get('server')}:{proxy.get('port')})")
-            best[cred] = (proxy, speed, delay)
+                               f"(same exit {ident[1]} as {proxy.get('server')}:{proxy.get('port')})")
+            best[ident] = (proxy, speed, delay)
         else:
             dropped.append(f"{proxy.get('server')}:{proxy.get('port')} "
-                           f"(duplicate credential of {prev[0].get('server')}:{prev[0].get('port')})")
+                           f"(same exit {ident[1]} as {prev[0].get('server')}:{prev[0].get('port')})")
 
     metrics: list[g.ProxyMetric] = []
     for proxy, speed, delay in best.values():
